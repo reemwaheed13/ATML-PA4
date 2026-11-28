@@ -82,13 +82,15 @@ class TestExport(unittest.TestCase):
             "standalone/original/rows.jsonl.gz": 10, "banks/alignment/rows.jsonl.gz": 10,
             "banks/student_off_s6304.jsonl.gz": 10, "distill/off_s6304/curves.json": 10,
             "distill/off_s6304/summary.json": 10, "distill/teacher_pool.meta.json": 10,
+            "distill/off_s6304/presentations.jsonl.gz": 10, "distill/on_s6304/presentations.jsonl.gz": 10,
             "merge_logs/off_s6304/merge_summary.json": 10, "costs/summary.json": 10,
         }
         drop = {
             "distill/teacher_pool.jsonl.gz": 6 * MB,
             "distill/off_s6304/adapter/adapter_model.safetensors": 100,
             "distill/off_s6304/adapter/adapter_config.json": 10,
-            "distill/off_s6304/presentations.jsonl.gz": 10,
+            "distill/off_s6304/adapter/presentations.jsonl.gz": 10,
+            "distill/presentations.jsonl.gz": 10, "distill/big_s1/presentations.jsonl.gz": 21 * MB,
             "merged/off_s6304/model.safetensors": 100, "merged/off_s6304/config.json": 10,
             "distill/off_s6304/optimizer.bin": 10, "banks/exact_spec_original_gamma4.jsonl.gz": 21 * MB,
         }
@@ -98,6 +100,10 @@ class TestExport(unittest.TestCase):
         self.assertEqual(set(reasons), set(drop))
         self.assertEqual(reasons["distill/teacher_pool.jsonl.gz"], "teacher-pool rollouts > 5 MB")
         self.assertEqual(reasons["banks/exact_spec_original_gamma4.jsonl.gz"], "file > 20 MB")
+        self.assertEqual(reasons["distill/big_s1/presentations.jsonl.gz"], "file > 20 MB")
+        self.assertEqual(reasons["distill/presentations.jsonl.gz"], "not whitelisted")
+        self.assertEqual(reasons["distill/off_s6304/adapter/presentations.jsonl.gz"],
+                         "checkpoint / adapter / merged-weights / training-cache directory")
 
     def test_small_teacher_pool_kept_and_rerun_idempotent(self):
         base, man, _, zip_path = self._run(3, {"distill/teacher_pool.jsonl.gz": 4 * MB, "check.json": 10})

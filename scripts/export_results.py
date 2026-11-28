@@ -5,7 +5,7 @@ staging directory that mirrors the repo's results/task{2,3}/, then zip it.
         --task 2 --staging /content/export_task2 --zip /content/drive/MyDrive/atml_pa4_results/export_task2.zip
 
 Only whitelisted files are copied (tables, plots, summaries, curves, manifests, validation
-outputs and per-condition / per-example / per-prompt results).  Model checkpoints, merged
+outputs and per-condition / per-example / per-prompt / per-presentation results).  Model checkpoints, merged
 weights, LoRA adapters, optimizer states and .npz MQAR streams are never copied, nor any
 teacher-pool rollout file > 5 MB or any file > 20 MB.  Every skipped file is printed with its
 size.  results/task{N}/EXPORT_MANIFEST.json lists each copied file with its sha256 and size.
@@ -49,6 +49,7 @@ WHITELIST = {
         "banks/alignment/*/rows.jsonl.gz", "banks/alignment/rows.jsonl.gz",  # per-prefix alignment
         "banks/*.jsonl.gz",                               # frozen prefix banks (per prompt)
         "distill/teacher_pool.jsonl.gz",                  # teacher pool (only if <= 5 MB)
+        "distill/*/presentations.jsonl.gz",               # per-presentation source ID / rollout seed / termination / scored tokens
     ],
 }
 
