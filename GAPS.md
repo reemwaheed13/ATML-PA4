@@ -126,7 +126,7 @@ Requirements checklist: `docs/REQUIREMENTS_T2T3.md` (state before this session).
 
 ---
 
-## Session E — results export (2026-11-28)
+## Session E — results export (2026-11-28) — CLOSED (2026-11-29)
 
 Gap: Task 2/3 drivers write only to Drive, but §4 Deliverables needs machine-readable
 per-condition and per-example results in the public repo.
@@ -148,8 +148,13 @@ per-condition and per-example results in the public repo.
 - `tests/test_export_results.py` covers the whitelist, deny list, caps, hashes and zip
   (4 tests, passed locally).
 
+### Done (`7186c25`)
+- `results/task2/` and `results/task3/` populated from the Colab `export_task{2,3}.zip`, unzipped
+  at the repo root. Every `EXPORT_MANIFEST.json` entry was verified against the extracted files:
+  task2 425/425 and task3 99/99 match on sha256 and size, with no unlisted files. 282 weight/cache
+  files were excluded by the exporter (258 task2, 24 task3; manifest `skipped`). No committed file is
+  over 20 MB; the largest is `results/task3/banks/alignment/rows.jsonl.gz`, 5.9 MB.
+- 126 CPU tests pass via notebook cell 4 on `transformers==4.57.1` / `huggingface_hub==0.36.2`.
+
 ### Open
-- `results/task2/` and `results/task3/` are still empty (`.gitkeep`). Run the export cells on
-  Colab, unzip both archives at the repo root, and commit.
-- The full pytest suite was not run in this session (no torch / transformers locally). Notebook
-  cell 4 runs it.
+- None. Session E is closed.

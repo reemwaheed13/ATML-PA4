@@ -45,7 +45,8 @@ unzip it at the repo root), and every reported number traces to those files; eac
 `EXPORT_MANIFEST.json` lists every file with its sha256 and size.
 
 Environment: `transformers==4.57.1`, `huggingface_hub==0.36.2` (pinned by the handout),
-plus `requirements.txt`. Seeds: 6304 throughout (MQAR runs also use 6305 and 6306; Task 3 distillation uses 6304 and 6305).
+plus `requirements.txt`. Seeds: 6304 throughout (MQAR runs also use 6305 and 6306; Task 3 distillation uses 6304 and 6305; `seed` in
+`results/task2/tables/b_runs.csv`, `results/task3/distill/{off,on}_s{6304,6305}/`).
 CPU tests: `python -m pytest -q tests`.
 
 ## Deviations
@@ -70,7 +71,8 @@ packed storage of Q2 and in the Q3 budgets, so Q3 is compared with Q2 like-for-l
 The folding in the original scaffold was removed: it applied the compensation twice,
 folded through SiLU, scaled the wrong axis of the predecessor, and ignored GQA.
 
-(e) Task 2B training data. Every run sees 144,000 examples, `make_example('train', K, regime, i)`
+(e) Task 2B training data. Every run sees 144,000 examples (`examples_seen` in
+`results/task2/b/runs/*/summary.json`), `make_example('train', K, regime, i)`
 for i < 144,000, each exactly once. These are the same examples for every seed and architecture
 with the same (K, regime). The seed controls initialisation and the order of the examples. The
 streams are cached as `.npz` files on Drive.
@@ -85,14 +87,36 @@ handout allows this when it is stated).
 K/V buffer, plus 2 ELU+1 linear heads with FP32 state) was fixed a priori. It is motivated by the
 linear-attention recall limits in Zoology (Arora et al. 2024), not by our own results. W=33 and FP16
 for the local buffer make its persistent state exactly equal to the linear comparator's (16,896
-B/layer), and the trainable parameter count is identical. Its prediction and development-selection
-rule were recorded in `grid_manifest.json` before training.
+B/layer; `theory_T256.*.state.bytes_per_layer` in `results/task2/b/grid_manifest.json`), and the
+trainable parameter count is identical (435,520; `params` in `results/task2/tables/b_runs.csv`).
+Its prediction and development-selection rule were recorded in `grid_manifest.json` before training.
 B2 did not show the expected degradation with K. Linear mixed-regime test accuracy was 0.986-0.997
-at K=4, 0.991-0.999 at K=8 and 0.929-0.998 at K=16.
-B3 scored 0.062-0.099, with near, far and mixed all at about 1/16, so the prediction is falsified.
-`window_K16_mixed` fails in the same way, at about 1/16. `b_runs.csv` flags such runs in
-`at_incontext_chance` (mixed-regime test accuracy at the run's own K below 2/K); `failed_to_learn`,
-which compares the training loss with ln 64, does not catch them.
+at K=4, 0.991-0.999 at K=8 and 0.929-0.998 at K=16 (`acc_K{4,8,16}_mixed` in
+`results/task2/tables/b_runs.csv`).
+B3 mixed-regime test accuracy was 0.062-0.099 (near 0.063-0.095, far 0.062-0.101), all at about
+1/16, so the prediction is falsified (`acc_K16_*` in `results/task2/tables/b_runs.csv`).
+`window_K16_mixed` fails differently. Its K=16 test accuracy is 0.068-0.070 on near (~1/16), 0.014-0.016
+on far (~1/64, label chance; `chance_label` = 0.015625) and 0.041 on mixed (`acc_K16_*` in
+`results/task2/tables/b_runs.csv`). Far pairs sit at distance 128-255, beyond the 2(W-1) = 126
+two-layer receptive field of W=64 window attention (`theory_T256.window.access.two_layer_receptive_field`
+in `results/task2/b/grid_manifest.json`). Its final train loss is 3.857-3.894 (`final_train_loss`, `b_runs.csv`).
+Window attention can still learn K=16 recall within its reach: `window_K16_near` reaches test accuracy 1.0
+on near (`b_runs.csv`). Its K=16 near dev accuracy at update 1000 is 0.9995-1.0 (1.0 for seeds 6305 and
+6306, 0.9995 for 6304, which reaches 1.0 at update 1500; `checkpoints` in
+`results/task2/b/runs/window_K16_near_s*/curves.json`).
+`b_runs.csv` flags B3 and `window_K16_mixed` in `at_incontext_chance` (mixed-regime test accuracy at the
+run's own K below 2/K). `failed_to_learn`, which compares the training loss with ln 64, does not catch them.
+Plateau, not a numerical failure: no `loss` or `grad_norm` entry is NaN or inf in any of the
+4,500 updates of any B3 or `window_K16_mixed` seed (`results/task2/b/runs/*/curves.json`). B3's
+final train loss is 2.788-2.833 (`final_train_loss`, `b_runs.csv`). For comparison, ln 16 = 2.773 is the
+loss of a uniform guess over the 16 in-context values, so B3 sits on the in-context chance plateau.
+The models that learn pass through the same plateau first. `dense_K16_mixed` K=16 mixed dev accuracy
+is 0.060-0.066 at update 1000 and 0.999-1.0 at update 2000 (seed 6305 is already at 1.0 at 1500).
+`linear_K16_mixed` is at 0.069-0.080 at update 3000 and 0.921-0.998 at 4500. B3 is still at 0.058-0.098
+at update 4500 (`checkpoints` in `results/task2/b/runs/*_K16_mixed_s*/curves.json`). The curves are
+plotted in `results/task2/plots/b_curves_local_linear.png` and `results/task2/plots/b_curves_window.png`.
+These results do not show whether B3 would leave the plateau with more updates; the budget was fixed at
+4,500 (`n_updates` in `grid_manifest.json`).
 B3 was evaluated before the B1/B2 results were reviewed. It was kept rather than replaced, because
 choosing a replacement after seeing its test results would select on the test set.
 
@@ -124,9 +148,11 @@ use batched left-padded sampling, seeded once per batch; the seed and batch row 
 The exact-speculative bank, on-policy rollouts and every timed generation use batch size 1.
 
 (l) Task 3 distillation. Off-policy uses one frozen teacher pool, built once and shared by both
-seeds: 1 rollout per math prompt and 8 per short prompt. Visit v of a prompt presents rollout
+seeds: 1 rollout per math prompt and 8 per short prompt (`rollouts_per_prompt` in
+`results/task3/distill/teacher_pool.meta.json`). Visit v of a prompt presents rollout
 v mod R, and the pool's generation time is charged in full to each off-policy run. Each
-optimizer update has exactly 256 teacher-scored tokens (the last has 64). A response that
+optimizer update has exactly 256 teacher-scored tokens (the last has 64; cumulative
+`teacher_scored_tokens` in `results/task3/distill/*/curves.json`). A response that
 crosses an update boundary is split, and the remainder is re-scored by the student after the
 step. The next presentation comes from the category whose quota is less filled.
 
@@ -138,7 +164,7 @@ accepted/examined fraction.
 (n) Task 2C / C1 pass criterion. C1 originally required the split-prefill argmax to agree with
 one full forward at every suffix position. On Colab the raw agreement was 0.970 and 0.971 for the
 two 2048-token cases: one argmax flip each, in about 34 suffix positions, with max |dlogit| 0.11-0.17
-(FP16). Greedy generation with 100% retention matched ordinary greedy generation exactly. The
+(FP16; `results/task2/tables/c1_validation.csv`). Greedy generation with 100% retention matched ordinary greedy generation exactly. The
 criterion is now: all logits finite, 100%-retention greedy tokens identical, scoring leaves the cache
 unchanged, the last suffix position's argmax agrees, and every mismatch is a near tie (full-forward
 top-1 minus top-2 margin <= 2 x that position's max |full - split| logit difference). The raw
@@ -147,7 +173,8 @@ agreement, the mismatch positions, margins and logit differences are still repor
 rounding-induced flip, but every argmax flip satisfies it: a flip from token i to token j needs
 margin <= |d_i| + |d_j| <= 2 max |d|. It is therefore descriptive. The conditions that can fail
 are the last-position agreement and the greedy match. The file carries `criterion_version: 2`,
-and the driver recomputes any file with a different or missing version.
+and the driver recomputes any file with a different or missing version
+(`results/task2/c/c1_validation.json`).
 
 ## Attribution
 
