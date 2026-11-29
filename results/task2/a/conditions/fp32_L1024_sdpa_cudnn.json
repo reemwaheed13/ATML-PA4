@@ -1,0 +1,14 @@
+{
+ "method": "sdpa_cudnn",
+ "dtype": "fp32",
+ "L": 1024,
+ "B": 2,
+ "H": 4,
+ "d": 64,
+ "tile_size": null,
+ "limitation": null,
+ "reference": "dense FP32 on the same FP32 tensors",
+ "status": "unsupported",
+ "message": "No available kernel. Aborting execution.",
+ "reference_available": true
+}

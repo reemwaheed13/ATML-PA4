@@ -1,0 +1,90 @@
+{
+ "method": "sdpa_efficient",
+ "dtype": "fp16",
+ "L": 2048,
+ "B": 2,
+ "H": 4,
+ "d": 64,
+ "tile_size": null,
+ "limitation": null,
+ "reference": "dense FP32 on the same FP32 tensors",
+ "output_error": {
+  "max_abs": 0.0016109943389892578,
+  "mean_abs": 2.464273893565405e-05,
+  "rel_fro": 0.0004217675013933331,
+  "finite": true
+ },
+ "output_finite": true,
+ "forward": {
+  "times_ms": [
+   0.27940300014961394,
+   0.24976499980766675,
+   0.24070399967968115,
+   0.2545920001466584,
+   0.2564189999247901,
+   0.24260100008177687,
+   0.23949400019773748,
+   0.2509440000721952,
+   0.25393600026291097,
+   0.23908599996502744
+  ],
+  "mean_ms": 0.25069440002880583,
+  "std_ms": 0.01206047372770333,
+  "median_ms": 0.2509440000721952,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_mem": {
+  "peak_alloc_mb": 42.2509765625,
+  "peak_alloc_above_baseline_mb": 2.0009765625,
+  "peak_reserved_mb": 82.0,
+  "baseline_alloc_mb": 40.25
+ },
+ "grad_error": {
+  "dQ": {
+   "max_abs": 0.0015804767608642578,
+   "mean_abs": 3.113867569481954e-05,
+   "rel_fro": 0.0006022788002155721,
+   "finite": true
+  },
+  "dK": {
+   "max_abs": 0.0017261505126953125,
+   "mean_abs": 2.4398525056312792e-05,
+   "rel_fro": 0.0005921341362409294,
+   "finite": true
+  },
+  "dV": {
+   "max_abs": 0.0027875900268554688,
+   "mean_abs": 1.9766604964388534e-05,
+   "rel_fro": 0.00044556192005984485,
+   "finite": true
+  }
+ },
+ "forward_backward": {
+  "times_ms": [
+   0.8650370000395924,
+   0.8535350002603082,
+   0.8409770002799632,
+   0.8242070002779656,
+   0.8394020001105673,
+   0.868015999913041,
+   0.9160159997918527,
+   0.9446990002288658,
+   0.9361140000692103,
+   0.9052510004039505
+  ],
+  "mean_ms": 0.8793254001375317,
+  "std_ms": 0.04296860715080423,
+  "median_ms": 0.868015999913041,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_backward_mem": {
+  "peak_alloc_mb": 60.3798828125,
+  "peak_alloc_above_baseline_mb": 8.1298828125,
+  "peak_reserved_mb": 82.0,
+  "baseline_alloc_mb": 52.25
+ },
+ "status": "ok",
+ "reference_available": true
+}

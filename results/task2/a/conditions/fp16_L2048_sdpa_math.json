@@ -1,0 +1,90 @@
+{
+ "method": "sdpa_math",
+ "dtype": "fp16",
+ "L": 2048,
+ "B": 2,
+ "H": 4,
+ "d": 64,
+ "tile_size": null,
+ "limitation": null,
+ "reference": "dense FP32 on the same FP32 tensors",
+ "output_error": {
+  "max_abs": 0.0016109943389892578,
+  "mean_abs": 2.2599526346311904e-05,
+  "rel_fro": 0.0003918044385500252,
+  "finite": true
+ },
+ "output_finite": true,
+ "forward": {
+  "times_ms": [
+   7.252507999965019,
+   7.213844000034442,
+   7.2409929998684675,
+   7.224403999771312,
+   7.229249999909371,
+   7.228648000364046,
+   7.226507999803289,
+   7.225960999676317,
+   7.241039000291494,
+   7.231423999655817
+  ],
+  "mean_ms": 7.231457899933957,
+  "std_ms": 0.01081828819074005,
+  "median_ms": 7.229249999909371,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_mem": {
+  "peak_alloc_mb": 360.26611328125,
+  "peak_alloc_above_baseline_mb": 320.01611328125,
+  "peak_reserved_mb": 386.0,
+  "baseline_alloc_mb": 40.25
+ },
+ "grad_error": {
+  "dQ": {
+   "max_abs": 0.0014688968658447266,
+   "mean_abs": 2.6861596779781394e-05,
+   "rel_fro": 0.0005138774286024272,
+   "finite": true
+  },
+  "dK": {
+   "max_abs": 0.0014189481735229492,
+   "mean_abs": 2.1144172933418304e-05,
+   "rel_fro": 0.0005081709241494536,
+   "finite": true
+  },
+  "dV": {
+   "max_abs": 0.0024366378784179688,
+   "mean_abs": 1.762071951816324e-05,
+   "rel_fro": 0.0003966367803514004,
+   "finite": true
+  }
+ },
+ "forward_backward": {
+  "times_ms": [
+   13.995353000154864,
+   13.961251999717206,
+   13.910298000155308,
+   13.911068000197702,
+   13.991070999963995,
+   13.957083000150305,
+   13.992543000313162,
+   13.987938999889593,
+   13.992379000228539,
+   13.997051999922405
+  ],
+  "mean_ms": 13.969603800069308,
+  "std_ms": 0.0340400134219384,
+  "median_ms": 13.991070999963995,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_backward_mem": {
+  "peak_alloc_mb": 572.25,
+  "peak_alloc_above_baseline_mb": 520.0,
+  "peak_reserved_mb": 642.0,
+  "baseline_alloc_mb": 52.25
+ },
+ "status": "ok",
+ "reference_available": true
+}

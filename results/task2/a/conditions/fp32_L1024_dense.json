@@ -1,0 +1,90 @@
+{
+ "method": "dense",
+ "dtype": "fp32",
+ "L": 1024,
+ "B": 2,
+ "H": 4,
+ "d": 64,
+ "tile_size": null,
+ "limitation": "dense and tiled are Python reference implementations; the tiled backward is autograd through the Python loop and stores every tile's intermediates - it is not FlashAttention and its speed/memory do not characterise a fused tiled kernel",
+ "reference": "dense FP32 on the same FP32 tensors",
+ "output_error": {
+  "max_abs": 0.0,
+  "mean_abs": 0.0,
+  "rel_fro": 0.0,
+  "finite": true
+ },
+ "output_finite": true,
+ "forward": {
+  "times_ms": [
+   1.6108610002447676,
+   1.6165680003723537,
+   1.6102899999168585,
+   1.6081799999483337,
+   1.6050350000114122,
+   1.5989540002010472,
+   1.6098770001917728,
+   1.600782999958028,
+   1.6061189999163616,
+   1.6044519998104079
+  ],
+  "mean_ms": 1.6071119000571343,
+  "std_ms": 0.005178387357054934,
+  "median_ms": 1.6081799999483337,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_mem": {
+  "peak_alloc_mb": 128.34375,
+  "peak_alloc_above_baseline_mb": 96.09375,
+  "peak_reserved_mb": 170.0,
+  "baseline_alloc_mb": 32.25
+ },
+ "grad_error": {
+  "dQ": {
+   "max_abs": 0.0,
+   "mean_abs": 0.0,
+   "rel_fro": 0.0,
+   "finite": true
+  },
+  "dK": {
+   "max_abs": 0.0,
+   "mean_abs": 0.0,
+   "rel_fro": 0.0,
+   "finite": true
+  },
+  "dV": {
+   "max_abs": 0.0,
+   "mean_abs": 0.0,
+   "rel_fro": 0.0,
+   "finite": true
+  }
+ },
+ "forward_backward": {
+  "times_ms": [
+   6.5518909996171715,
+   6.591208999907394,
+   6.537584999932733,
+   6.5834879997055396,
+   6.58562799981155,
+   6.598277000193775,
+   6.611588000396296,
+   6.591191000097751,
+   6.6027689999828,
+   6.642134000230726
+  ],
+  "mean_ms": 6.589575999987574,
+  "std_ms": 0.029207652938442828,
+  "median_ms": 6.591208999907394,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_backward_mem": {
+  "peak_alloc_mb": 267.328125,
+  "peak_alloc_above_baseline_mb": 223.078125,
+  "peak_reserved_mb": 362.0,
+  "baseline_alloc_mb": 44.25
+ },
+ "status": "ok",
+ "reference_available": true
+}

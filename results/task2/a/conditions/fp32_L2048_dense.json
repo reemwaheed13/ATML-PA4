@@ -1,0 +1,90 @@
+{
+ "method": "dense",
+ "dtype": "fp32",
+ "L": 2048,
+ "B": 2,
+ "H": 4,
+ "d": 64,
+ "tile_size": null,
+ "limitation": "dense and tiled are Python reference implementations; the tiled backward is autograd through the Python loop and stores every tile's intermediates - it is not FlashAttention and its speed/memory do not characterise a fused tiled kernel",
+ "reference": "dense FP32 on the same FP32 tensors",
+ "output_error": {
+  "max_abs": 0.0,
+  "mean_abs": 0.0,
+  "rel_fro": 0.0,
+  "finite": true
+ },
+ "output_finite": true,
+ "forward": {
+  "times_ms": [
+   9.678635999989638,
+   9.661880999829009,
+   9.67343999991499,
+   9.674123999957374,
+   9.698041999854468,
+   9.691316000044026,
+   9.702847000426118,
+   9.67354400017939,
+   9.70047999999224,
+   9.709048999866354
+  ],
+  "mean_ms": 9.68633590000536,
+  "std_ms": 0.015940127989444934,
+  "median_ms": 9.691316000044026,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_mem": {
+  "peak_alloc_mb": 432.4375,
+  "peak_alloc_above_baseline_mb": 384.1875,
+  "peak_reserved_mb": 466.0,
+  "baseline_alloc_mb": 48.25
+ },
+ "grad_error": {
+  "dQ": {
+   "max_abs": 0.0,
+   "mean_abs": 0.0,
+   "rel_fro": 0.0,
+   "finite": true
+  },
+  "dK": {
+   "max_abs": 0.0,
+   "mean_abs": 0.0,
+   "rel_fro": 0.0,
+   "finite": true
+  },
+  "dV": {
+   "max_abs": 0.0,
+   "mean_abs": 0.0,
+   "rel_fro": 0.0,
+   "finite": true
+  }
+ },
+ "forward_backward": {
+  "times_ms": [
+   33.296720999715035,
+   33.25572099993224,
+   33.3090640001501,
+   33.29833800034976,
+   33.30127100025493,
+   33.22594199971718,
+   33.21510999967359,
+   33.22617899993929,
+   33.28645300007338,
+   33.22984400028872
+  ],
+  "mean_ms": 33.26446430000942,
+  "std_ms": 0.037529071470061695,
+  "median_ms": 33.28645300007338,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_backward_mem": {
+  "peak_alloc_mb": 968.40625,
+  "peak_alloc_above_baseline_mb": 896.15625,
+  "peak_reserved_mb": 1234.0,
+  "baseline_alloc_mb": 72.25
+ },
+ "status": "ok",
+ "reference_available": true
+}

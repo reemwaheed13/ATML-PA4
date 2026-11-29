@@ -1,0 +1,16 @@
+{
+ "n_rollouts": 2900,
+ "teacher_generation_seconds": 305.576447592,
+ "rollouts_per_prompt": {
+  "math": 1,
+  "short": 8
+ },
+ "tokens": {
+  "math": 90759,
+  "short": 35343
+ },
+ "eos_rate": {
+  "math": 0.226,
+  "short": 0.76
+ }
+}

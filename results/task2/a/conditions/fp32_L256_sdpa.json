@@ -1,0 +1,103 @@
+{
+ "method": "sdpa",
+ "dtype": "fp32",
+ "L": 256,
+ "B": 2,
+ "H": 4,
+ "d": 64,
+ "tile_size": null,
+ "limitation": null,
+ "reference": "dense FP32 on the same FP32 tensors",
+ "output_error": {
+  "max_abs": 1.430511474609375e-06,
+  "mean_abs": 8.82632917864612e-08,
+  "rel_fro": 5.896266088711855e-07,
+  "finite": true
+ },
+ "output_finite": true,
+ "forward": {
+  "times_ms": [
+   0.08061000016823527,
+   0.07625800026289653,
+   0.07625799980814918,
+   0.07528100013587391,
+   0.07522699979745084,
+   0.07594399994559353,
+   0.07470499986084178,
+   0.07702899983996758,
+   0.07773299967084313,
+   0.0897899999472429
+  ],
+  "mean_ms": 0.07788349994370947,
+  "std_ms": 0.004508392023860441,
+  "median_ms": 0.07625800026289653,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_mem": {
+  "peak_alloc_mb": 20.7509765625,
+  "peak_alloc_above_baseline_mb": 0.5009765625,
+  "peak_reserved_mb": 46.0,
+  "baseline_alloc_mb": 20.25
+ },
+ "grad_error": {
+  "dQ": {
+   "max_abs": 2.86102294921875e-06,
+   "mean_abs": 1.1477794004122188e-07,
+   "rel_fro": 9.76060164248338e-07,
+   "finite": true
+  },
+  "dK": {
+   "max_abs": 4.5299530029296875e-06,
+   "mean_abs": 9.829523861526468e-08,
+   "rel_fro": 1.0633630154188722e-06,
+   "finite": true
+  },
+  "dV": {
+   "max_abs": 4.0531158447265625e-06,
+   "mean_abs": 8.340627744019002e-08,
+   "rel_fro": 7.687401648581726e-07,
+   "finite": true
+  }
+ },
+ "forward_backward": {
+  "times_ms": [
+   0.42808900025193,
+   0.40289899970957777,
+   0.4031029998259328,
+   0.4164179999861517,
+   0.3955310003220802,
+   0.4048129999318917,
+   0.39464500014219084,
+   0.3919709997717291,
+   0.39123099986682064,
+   0.37290799991751555
+  ],
+  "mean_ms": 0.400160799972582,
+  "std_ms": 0.014994319391154733,
+  "median_ms": 0.40289899970957777,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_backward_mem": {
+  "peak_alloc_mb": 24.7744140625,
+  "peak_alloc_above_baseline_mb": 1.5244140625,
+  "peak_reserved_mb": 50.0,
+  "baseline_alloc_mb": 23.25
+ },
+ "dispatched_forward": {
+  "backend": "efficient",
+  "kernels": [
+   "fmha_cutlassF_f32_aligned_64x64_rf_sm80(PyTorchMemEffAttention::AttentionKernel<float, cutlass::arch::Sm80, true, 64, 64, 64, true, true>::Params)"
+  ]
+ },
+ "dispatched_backward": {
+  "backend": "efficient",
+  "kernels": [
+   "fmha_cutlassB_f32_aligned_64x64_k64_sm80(PyTorchMemEffAttention::AttentionBackwardKernel<cutlass::arch::Sm80, float, true, false, false, 64, 64, 64, false>::Params)",
+   "fmha_cutlassF_f32_aligned_64x64_rf_sm80(PyTorchMemEffAttention::AttentionKernel<float, cutlass::arch::Sm80, true, 64, 64, 64, true, true>::Params)"
+  ]
+ },
+ "status": "ok",
+ "reference_available": true
+}

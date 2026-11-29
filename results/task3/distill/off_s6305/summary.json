@@ -1,0 +1,69 @@
+{
+ "method": "off-policy",
+ "seed": 6305,
+ "quota": {
+  "math": 30000,
+  "short": 10000
+ },
+ "scored_tokens": {
+  "math": 30000,
+  "short": 10000
+ },
+ "n_presentations": 860,
+ "updates": 157,
+ "skipped_updates": 1,
+ "skipped_at": [
+  103
+ ],
+ "truncated_by_quota": 2,
+ "presentations_by_category": {
+  "math": 164,
+  "short": 696
+ },
+ "mean_response_len": {
+  "math": 183.8658536585366,
+  "short": 14.376436781609195
+ },
+ "eos_rate": {
+  "math": 0.21341463414634146,
+  "short": 0.7514367816091954
+ },
+ "costs_s": {
+  "teacher_scoring_s": 44.11793735499532,
+  "student_rollout_s": 0.0,
+  "student_fwd_bwd_s": 158.82651152599715,
+  "optimizer_s": 1.6473676860014166,
+  "teacher_generation_s_pool": 305.576447592,
+  "wall_train_s": 210.29093958999988
+ },
+ "peak_alloc_mb": 4958.53564453125,
+ "params": {
+  "total_params": 495114112,
+  "trainable_adapter_params": 1081344,
+  "backbone_params": 494032768
+ },
+ "settings": {
+  "lr": 0.0003,
+  "weight_decay": 0.01,
+  "tokens_per_update": 256,
+  "grad_clip": 1.0,
+  "lora": {
+   "r": 8,
+   "lora_alpha": 16,
+   "lora_dropout": 0.0,
+   "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj"
+   ],
+   "bias": "none"
+  },
+  "caps": {
+   "math": 192,
+   "short": 32
+  },
+  "precision": "FP16 backbone, FP32 LoRA + AdamW state, FP16 autocast, dynamic GradScaler"
+ },
+ "teacher_pool_note": "shared frozen pool built once for both off-policy seeds; its generation time is charged in full to each off-policy run's total"
+}

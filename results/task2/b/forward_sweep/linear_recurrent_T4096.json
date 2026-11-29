@@ -1,0 +1,46 @@
+{
+ "method": "linear_recurrent",
+ "attn_type": "linear",
+ "linear_mode": "recurrent",
+ "T": 4096,
+ "B": 4,
+ "H": 4,
+ "d": 32,
+ "layers": 2,
+ "materializes": "O(d^2) running state only; Python loop over T",
+ "n_warmup": 3,
+ "n_rep": 10,
+ "dtype": "float32",
+ "status": "ok",
+ "times_ms": [
+  2036.847994999789,
+  2042.141953999817,
+  2029.6253100000285,
+  2045.0493190000998,
+  2040.9949299996697,
+  2076.3814749998346,
+  2039.752473000135,
+  2024.6407089998684,
+  2027.2695789999489,
+  2053.5514679995686
+ ],
+ "mean_ms": 2041.625521199876,
+ "std_ms": 15.00927982578554,
+ "median_ms": 2040.3737014999024,
+ "tokens_per_s": 8024.978052963906,
+ "peak_alloc_mb": 105.91162109375,
+ "peak_alloc_above_inputs_mb": 88.0,
+ "peak_reserved_mb": 174.0,
+ "theory": {
+  "pairs_per_layer_all_heads": 0.0,
+  "state_bytes_per_layer": 16896,
+  "mask_bytes": 0,
+  "linear_kernel_matrix_bytes": 0
+ },
+ "env": {
+  "torch": "2.14.1+cu130",
+  "python": "3.13.16",
+  "device": "cuda",
+  "cuda_device": "NVIDIA L4"
+ }
+}

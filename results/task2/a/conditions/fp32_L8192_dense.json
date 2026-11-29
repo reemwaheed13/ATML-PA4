@@ -1,0 +1,90 @@
+{
+ "method": "dense",
+ "dtype": "fp32",
+ "L": 8192,
+ "B": 2,
+ "H": 4,
+ "d": 64,
+ "tile_size": null,
+ "limitation": "dense and tiled are Python reference implementations; the tiled backward is autograd through the Python loop and stores every tile's intermediates - it is not FlashAttention and its speed/memory do not characterise a fused tiled kernel",
+ "reference": "dense FP32 on the same FP32 tensors",
+ "output_error": {
+  "max_abs": 0.0,
+  "mean_abs": 0.0,
+  "rel_fro": 0.0,
+  "finite": true
+ },
+ "output_finite": true,
+ "forward": {
+  "times_ms": [
+   150.7250260001456,
+   150.6473559998085,
+   150.72199399992314,
+   150.74374800042278,
+   150.704420999773,
+   150.9566019999511,
+   150.802184999975,
+   150.67273099975864,
+   150.86498299979212,
+   150.62984499991217
+  ],
+  "mean_ms": 150.7468890999462,
+  "std_ms": 0.10165303544961588,
+  "median_ms": 150.7250260001456,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_mem": {
+  "peak_alloc_mb": 6289.0,
+  "peak_alloc_above_baseline_mb": 6144.75,
+  "peak_reserved_mb": 8298.0,
+  "baseline_alloc_mb": 144.25
+ },
+ "grad_error": {
+  "dQ": {
+   "max_abs": 0.0,
+   "mean_abs": 0.0,
+   "rel_fro": 0.0,
+   "finite": true
+  },
+  "dK": {
+   "max_abs": 0.0,
+   "mean_abs": 0.0,
+   "rel_fro": 0.0,
+   "finite": true
+  },
+  "dV": {
+   "max_abs": 0.0,
+   "mean_abs": 0.0,
+   "rel_fro": 0.0,
+   "finite": true
+  }
+ },
+ "forward_backward": {
+  "times_ms": [
+   516.2627449999491,
+   516.5165250000427,
+   517.4205329999495,
+   517.3889400002736,
+   516.359614999601,
+   515.6404970002768,
+   516.2422200000947,
+   516.4200849999361,
+   517.6061899996967,
+   517.751626000063
+  ],
+  "mean_ms": 516.7608975999883,
+  "std_ms": 0.717634773395716,
+  "median_ms": 516.5165250000427,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_backward_mem": {
+  "peak_alloc_mb": 14624.875,
+  "peak_alloc_above_baseline_mb": 14384.625,
+  "peak_reserved_mb": 20586.0,
+  "baseline_alloc_mb": 240.25
+ },
+ "status": "ok",
+ "reference_available": true
+}

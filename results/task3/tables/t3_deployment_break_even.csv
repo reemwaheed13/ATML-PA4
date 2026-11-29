@@ -1,0 +1,9 @@
+draft,gamma,saving_vs_target_ms_per_request,saving_vs_original_draft_ms_per_request,upfront_cost_s,requests_to_break_even_vs_original_draft,note
+off_s6304,2,-150.02265956667694,28.700372375033112,515.9953703189965,17978.69949477968,None = no measured per-request gain over the original draft
+off_s6304,4,-273.32927558751413,37.73173859585194,515.9953703189965,13675.366933018104,None = no measured per-request gain over the original draft
+off_s6305,2,-181.86294304995272,-3.1399111082426714,513.2680262799943,,None = no measured per-request gain over the original draft
+off_s6305,4,-242.7097540166907,68.35126016667536,513.2680262799943,7509.26939793625,None = no measured per-request gain over the original draft
+on_s6304,2,-223.30572910424658,-44.58269716253653,2343.3969076229896,,None = no measured per-request gain over the original draft
+on_s6304,4,-261.4460908875496,49.61492329581648,2343.3969076229896,47231.69465870331,None = no measured per-request gain over the original draft
+on_s6305,2,-155.32814302910083,23.39488891260922,2057.1631951699997,87932.16342486003,None = no measured per-request gain over the original draft
+on_s6305,4,-215.59214248764724,95.46887169571883,2057.1631951699997,21547.999453964956,None = no measured per-request gain over the original draft

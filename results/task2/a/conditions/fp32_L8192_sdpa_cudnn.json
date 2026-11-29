@@ -1,0 +1,14 @@
+{
+ "method": "sdpa_cudnn",
+ "dtype": "fp32",
+ "L": 8192,
+ "B": 2,
+ "H": 4,
+ "d": 64,
+ "tile_size": null,
+ "limitation": null,
+ "reference": null,
+ "status": "unsupported",
+ "message": "No available kernel. Aborting execution.",
+ "reference_available": false
+}

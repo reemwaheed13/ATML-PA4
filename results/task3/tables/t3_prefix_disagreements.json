@@ -1,0 +1,134 @@
+[
+ {
+  "prompt_id": "SHORT-familiar-0013",
+  "position": 53,
+  "target_top": " crates",
+  "original_top": " purchased",
+  "off_s6304_top": " items",
+  "on_s6304_top": " crates",
+  "original_tv": 0.5236459374427795,
+  "off_s6304_tv": 0.525286853313446,
+  "on_s6304_tv": 0.163051575422287
+ },
+ {
+  "prompt_id": "GSM8K-0049",
+  "position": 93,
+  "target_top": "6",
+  "original_top": "6",
+  "off_s6304_top": "6",
+  "on_s6304_top": "6",
+  "original_tv": 0.2500811219215393,
+  "off_s6304_tv": 0.1725618690252304,
+  "on_s6304_tv": 0.533503532409668
+ },
+ {
+  "prompt_id": "GSM8K-0001",
+  "position": 41,
+  "target_top": " distance",
+  "original_top": " distance",
+  "off_s6304_top": " distance",
+  "on_s6304_top": " distance",
+  "original_tv": 0.1591716855764389,
+  "off_s6304_tv": 0.08926916122436523,
+  "on_s6304_tv": 0.3815479576587677
+ },
+ {
+  "prompt_id": "GSM8K-0049",
+  "position": 131,
+  "target_top": " jelly",
+  "original_top": " spring",
+  "off_s6304_top": " spring",
+  "on_s6304_top": " jelly",
+  "original_tv": 0.6027064919471741,
+  "off_s6304_tv": 0.5477613806724548,
+  "on_s6304_tv": 0.2630748152732849
+ },
+ {
+  "prompt_id": "GSM8K-0022",
+  "position": 23,
+  "target_top": " total",
+  "original_top": " total",
+  "off_s6304_top": " costs",
+  "on_s6304_top": " total",
+  "original_tv": 0.4323543608188629,
+  "off_s6304_tv": 0.6231714487075806,
+  "on_s6304_tv": 0.35286810994148254
+ },
+ {
+  "prompt_id": "GSM8K-0018",
+  "position": 27,
+  "target_top": ":",
+  "original_top": ":",
+  "off_s6304_top": ":",
+  "on_s6304_top": ":",
+  "original_tv": 0.13587155938148499,
+  "off_s6304_tv": 0.19145438075065613,
+  "on_s6304_tv": 0.4560195207595825
+ },
+ {
+  "prompt_id": "GSM8K-0026",
+  "position": 120,
+  "target_top": " hours",
+  "original_top": " hours",
+  "off_s6304_top": " hours",
+  "on_s6304_top": " hours",
+  "original_tv": 0.0404931977391243,
+  "off_s6304_tv": 0.05188916623592377,
+  "on_s6304_tv": 0.31180232763290405
+ },
+ {
+  "prompt_id": "GSM8K-0056",
+  "position": 94,
+  "target_top": "Johnny",
+  "original_top": "Johnny",
+  "off_s6304_top": "Johnny",
+  "on_s6304_top": "Johnny",
+  "original_tv": 0.28104880452156067,
+  "off_s6304_tv": 0.220585897564888,
+  "on_s6304_tv": 0.4770262837409973
+ },
+ {
+  "prompt_id": "GSM8K-0040",
+  "position": 130,
+  "target_top": "0",
+  "original_top": "6",
+  "off_s6304_top": "6",
+  "on_s6304_top": "6",
+  "original_tv": 0.4541771709918976,
+  "off_s6304_tv": 0.44295474886894226,
+  "on_s6304_tv": 0.18924102187156677
+ },
+ {
+  "prompt_id": "GSM8K-0048",
+  "position": 82,
+  "target_top": "S",
+  "original_top": "S",
+  "off_s6304_top": "S",
+  "on_s6304_top": "S",
+  "original_tv": 0.18083398044109344,
+  "off_s6304_tv": 0.29234302043914795,
+  "on_s6304_tv": 0.03992750123143196
+ },
+ {
+  "prompt_id": "SHORT-familiar-0002",
+  "position": 8,
+  "target_top": " and",
+  "original_top": " which",
+  "off_s6304_top": " and",
+  "on_s6304_top": " and",
+  "original_tv": 0.5376299619674683,
+  "off_s6304_tv": 0.06923036277294159,
+  "on_s6304_tv": 0.32157111167907715
+ },
+ {
+  "prompt_id": "GSM8K-0042",
+  "position": 159,
+  "target_top": "6",
+  "original_top": "6",
+  "off_s6304_top": "6",
+  "on_s6304_top": "6",
+  "original_tv": 0.2415163218975067,
+  "off_s6304_tv": 0.20786479115486145,
+  "on_s6304_tv": 0.45966607332229614
+ }
+]

@@ -1,0 +1,6 @@
+attn_type,theory_attended_pairs_T256,theory_mean_positions_per_query_per_head,theory_two_layer_receptive_field,theory_state_bytes_per_layer_T256,measured_ms_per_update_mean,measured_peak_alloc_mb_train_mean,n_runs
+dense,263168.0,"[128.5, 128.5, 128.5, 128.5]",255,262144,5.955869555648138,376.73876953125,12
+window,114944.0,"[56.125, 56.125, 56.125, 56.125]",126,65536,6.752913873166681,376.73876953125,12
+linear,0,"[null, null, null, null]",255,16896,9.072019656370367,760.9749348958334,9
+dilated,90752.0,"[56.125, 56.125, 32.5, 32.5]",255,162304,7.095739405592549,376.73046875,6
+local_linear,31680.0,"[30.9375, 30.9375, null, null]",255,16896,9.342873036000094,521.0302734375,3

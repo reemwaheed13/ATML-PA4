@@ -1,0 +1,19 @@
+a,b,metric,observed_diff,ci_lo,ci_hi,n_resamples,observed,n_units,statistic
+fp16,sink_recent,"exact_match (b - a, pp/100)",-0.6666666666666667,-0.7333333333333334,-0.5944444444444444,2000,,,
+fp16,sink_recent,ref_answer_nll_mean (b - a),,1.6376309359360168,2.024965004491006,2000,1.8320950815037578,180,diff
+fp16,question_aware,"exact_match (b - a, pp/100)",0.0,0.0,0.0,2000,,,
+fp16,question_aware,ref_answer_nll_mean (b - a),,-0.0003141387576559079,-3.250588630786895e-05,2000,-0.0001660784165728222,180,diff
+fp16,int4_tokenwise,"exact_match (b - a, pp/100)",-1.0,-1.0,-1.0,2000,,,
+fp16,int4_tokenwise,ref_answer_nll_mean (b - a),,4.23472549613986,4.490539913257231,2000,4.359261199040157,180,diff
+fp16,int4_channelwise,"exact_match (b - a, pp/100)",0.0,0.0,0.0,2000,,,
+fp16,int4_channelwise,ref_answer_nll_mean (b - a),,0.0004203376471195951,0.000908975843776716,2000,0.0006552551585425844,180,diff
+fp16,hybrid,"exact_match (b - a, pp/100)",-0.01666666666666672,-0.03888888888888886,0.0,2000,,,
+fp16,hybrid,ref_answer_nll_mean (b - a),,0.0016461581445683907,0.036095660210493305,2000,0.015764571227919078,180,diff
+sink_recent,question_aware,"exact_match (b - a, pp/100)",0.6666666666666667,0.5944444444444444,0.7333333333333334,2000,,,
+sink_recent,question_aware,ref_answer_nll_mean (b - a),,-2.02434440832982,-1.6377508374064949,2000,-1.8322611599203305,180,diff
+int4_tokenwise,int4_channelwise,"exact_match (b - a, pp/100)",1.0,1.0,1.0,2000,,,
+int4_tokenwise,int4_channelwise,ref_answer_nll_mean (b - a),,-4.488584408103756,-4.233696727492982,2000,-4.358605943881614,180,diff
+question_aware,hybrid,"exact_match (b - a, pp/100)",-0.01666666666666672,-0.03888888888888886,0.0,2000,,,
+question_aware,hybrid,ref_answer_nll_mean (b - a),,0.0017330799955339493,0.03634151378860729,2000,0.0159306496444919,180,diff
+int4_channelwise,hybrid,"exact_match (b - a, pp/100)",-0.01666666666666672,-0.03888888888888886,0.0,2000,,,
+int4_channelwise,hybrid,ref_answer_nll_mean (b - a),,0.001057254382612882,0.035291683633133494,2000,0.015109316069376492,180,diff

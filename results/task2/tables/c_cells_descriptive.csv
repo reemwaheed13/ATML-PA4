@@ -1,0 +1,19 @@
+target_tokens,position,distractors,n,note,fp16,sink_recent,question_aware,int4_tokenwise,int4_channelwise,hybrid
+2048,end,0,10,descriptive (10 prompts per cell),1.0,1.0,1.0,0.0,1.0,1.0
+2048,end,2,10,descriptive (10 prompts per cell),1.0,1.0,1.0,0.0,1.0,1.0
+2048,end,8,10,descriptive (10 prompts per cell),1.0,1.0,1.0,0.0,1.0,1.0
+2048,middle,0,10,descriptive (10 prompts per cell),1.0,0.0,1.0,0.0,1.0,1.0
+2048,middle,2,10,descriptive (10 prompts per cell),1.0,0.0,1.0,0.0,1.0,1.0
+2048,middle,8,10,descriptive (10 prompts per cell),1.0,0.0,1.0,0.0,1.0,0.8
+2048,start,0,10,descriptive (10 prompts per cell),1.0,0.0,1.0,0.0,1.0,1.0
+2048,start,2,10,descriptive (10 prompts per cell),1.0,0.0,1.0,0.0,1.0,1.0
+2048,start,8,10,descriptive (10 prompts per cell),1.0,0.0,1.0,0.0,1.0,1.0
+4096,end,0,10,descriptive (10 prompts per cell),1.0,1.0,1.0,0.0,1.0,1.0
+4096,end,2,10,descriptive (10 prompts per cell),1.0,1.0,1.0,0.0,1.0,1.0
+4096,end,8,10,descriptive (10 prompts per cell),1.0,1.0,1.0,0.0,1.0,1.0
+4096,middle,0,10,descriptive (10 prompts per cell),1.0,0.0,1.0,0.0,1.0,1.0
+4096,middle,2,10,descriptive (10 prompts per cell),1.0,0.0,1.0,0.0,1.0,1.0
+4096,middle,8,10,descriptive (10 prompts per cell),1.0,0.0,1.0,0.0,1.0,0.9
+4096,start,0,10,descriptive (10 prompts per cell),1.0,0.0,1.0,0.0,1.0,1.0
+4096,start,2,10,descriptive (10 prompts per cell),1.0,0.0,1.0,0.0,1.0,1.0
+4096,start,8,10,descriptive (10 prompts per cell),1.0,0.0,1.0,0.0,1.0,1.0

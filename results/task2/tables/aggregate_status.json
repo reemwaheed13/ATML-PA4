@@ -1,0 +1,85 @@
+{
+ "a": {
+  "status": "ok",
+  "n_conditions": 84,
+  "errors": [],
+  "plots": [
+   "a_latency_forward.png",
+   "a_latency_fwd_bwd.png",
+   "a_memory_forward.png",
+   "a_memory_fwd_bwd.png",
+   "a_output_error.png",
+   "a_grad_error.png"
+  ],
+  "checks": "/content/drive/MyDrive/atml_pa4_results/task2/a/checks.json"
+ },
+ "b": {
+  "status": "ok",
+  "n_runs": 42,
+  "missing_runs": [],
+  "plots": [
+   "b_curves_dense.png",
+   "b_curves_dilated.png",
+   "b_curves_linear.png",
+   "b_curves_local_linear.png",
+   "b_curves_window.png",
+   "b_heatmap_dense_K4_mixed.png",
+   "b_heatmap_dense_K8_mixed.png",
+   "b_heatmap_dense_K16_mixed.png",
+   "b_heatmap_dense_K16_near.png",
+   "b_heatmap_dilated_K4_mixed.png",
+   "b_heatmap_dilated_K16_mixed.png",
+   "b_heatmap_linear_K4_mixed.png",
+   "b_heatmap_linear_K8_mixed.png",
+   "b_heatmap_linear_K16_mixed.png",
+   "b_heatmap_local_linear_K16_mixed.png",
+   "b_heatmap_window_K4_near.png",
+   "b_heatmap_window_K8_near.png",
+   "b_heatmap_window_K16_mixed.png",
+   "b_heatmap_window_K16_near.png",
+   "b_regimes_by_config.png",
+   "b_forward_sweep.png"
+  ]
+ },
+ "c": {
+  "status": "ok",
+  "n_prompts": 180,
+  "methods": [
+   "fp16",
+   "sink_recent",
+   "question_aware",
+   "int4_tokenwise",
+   "int4_channelwise",
+   "hybrid"
+  ],
+  "plots": [
+   "c_accuracy_by_factor.png"
+  ],
+  "c1_validation": true,
+  "c1_criterion_version": 2,
+  "c1_cases": [
+   {
+    "id": "KV-2048-start-0-00",
+    "n_mismatches": 1,
+    "all_mismatches_near_tie": true
+   },
+   {
+    "id": "KV-2048-end-0-00",
+    "n_mismatches": 1,
+    "all_mismatches_near_tie": true
+   },
+   {
+    "id": "KV-4096-start-0-00",
+    "n_mismatches": 0,
+    "all_mismatches_near_tie": true
+   },
+   {
+    "id": "KV-4096-end-0-00",
+    "n_mismatches": 0,
+    "all_mismatches_near_tie": true
+   }
+  ],
+  "quant_diagnostic": "ok",
+  "packed_bench": "ok"
+ }
+}

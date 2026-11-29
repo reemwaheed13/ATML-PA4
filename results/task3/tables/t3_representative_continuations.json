@@ -1,0 +1,254 @@
+[
+ {
+  "workload": "math",
+  "prompt_id": "GSM8K-0000",
+  "draft": "original",
+  "spec_text": "To determine how much Janet makes every day at the farmers' market, we need to follow these steps:\n\n1. Calculate the total number of eggs laid per day.\n2. Subtract the number of eggs eaten for breakfast.\n3. Subtract the number of eggs used to make muffins.\n4. Calculate the number of eggs",
+  "accepted_per_round": [
+   4,
+   1,
+   4,
+   4,
+   0,
+   4,
+   4,
+   2,
+   4,
+   4,
+   0,
+   1,
+   4,
+   2,
+   0,
+   0,
+   4,
+   0,
+   3
+  ],
+  "eos": false
+ },
+ {
+  "workload": "math",
+  "prompt_id": "GSM8K-0000",
+  "draft": "off_s6304",
+  "spec_text": "To calculate how much Janet makes every day at the farmers' market, we need to determine how many eggs she has left after eating some for breakfast and selling some muffins, and then calculate the value of the eggs. \n\n1. Daily egg production: 16 eggs/day.\n2. Eggs eaten for breakfast:",
+  "accepted_per_round": [
+   4,
+   1,
+   4,
+   4,
+   3,
+   2,
+   0,
+   0,
+   0,
+   0,
+   4,
+   4,
+   1,
+   1,
+   4,
+   3,
+   0,
+   4,
+   2,
+   3
+  ],
+  "eos": false
+ },
+ {
+  "workload": "math",
+  "prompt_id": "GSM8K-0000",
+  "draft": "off_s6305",
+  "spec_text": "To calculate how much Janet makes every day at the farmers' market, we need to determine how many eggs she has left after eating three for breakfast and bakes muffins for her friends, and then calculate the revenue from selling those eggs. \n\n1. Daily production of eggs by Jan's ducks: 16 eggs",
+  "accepted_per_round": [
+   4,
+   1,
+   4,
+   4,
+   1,
+   3,
+   2,
+   0,
+   0,
+   3,
+   2,
+   4,
+   0,
+   4,
+   4,
+   1,
+   0,
+   1,
+   0,
+   0,
+   4,
+   0
+  ],
+  "eos": false
+ },
+ {
+  "workload": "math",
+  "prompt_id": "GSM8K-0000",
+  "draft": "on_s6304",
+  "spec_text": "Let's break down the information:\n\n- IDuck:: X- egg::16/day\n- 1day:: JTakes::3foreater:: morning\n- 1day:: JBakes:: 4muffins= 16guestsBFrost:: andHeSellsHerLeftover::",
+  "accepted_per_round": [
+   4,
+   0,
+   4,
+   2,
+   0,
+   0,
+   1,
+   2,
+   0,
+   0,
+   2,
+   2,
+   3,
+   2,
+   4,
+   1,
+   1,
+   2,
+   1,
+   0,
+   1,
+   4,
+   0,
+   2,
+   1
+  ],
+  "eos": false
+ },
+ {
+  "workload": "math",
+  "prompt_id": "GSM8K-0000",
+  "draft": "on_s6305",
+  "spec_text": "To calculate how much Janet makes every day at the farmers' market, we need to determine how many eggs she has left after making breakfast and baking muffins for her friends, and then calculate the value of those remaining eggs. \n\n1. Daily total eggs laid: 16 eggs\n2. Eggs eaten for breakfast",
+  "accepted_per_round": [
+   4,
+   1,
+   4,
+   4,
+   1,
+   3,
+   0,
+   0,
+   1,
+   4,
+   4,
+   1,
+   0,
+   2,
+   4,
+   1,
+   4,
+   2,
+   2,
+   1,
+   0
+  ],
+  "eos": false
+ },
+ {
+  "workload": "familiar",
+  "prompt_id": "SHORT-familiar-0000",
+  "draft": "original",
+  "spec_text": "May<|im_end|>",
+  "accepted_per_round": [
+   2
+  ],
+  "eos": true
+ },
+ {
+  "workload": "familiar",
+  "prompt_id": "SHORT-familiar-0000",
+  "draft": "off_s6304",
+  "spec_text": "May<|im_end|>",
+  "accepted_per_round": [
+   2
+  ],
+  "eos": true
+ },
+ {
+  "workload": "familiar",
+  "prompt_id": "SHORT-familiar-0000",
+  "draft": "off_s6305",
+  "spec_text": "May<|im_end|>",
+  "accepted_per_round": [
+   2
+  ],
+  "eos": true
+ },
+ {
+  "workload": "familiar",
+  "prompt_id": "SHORT-familiar-0000",
+  "draft": "on_s6304",
+  "spec_text": "May<|im_end|>",
+  "accepted_per_round": [
+   2
+  ],
+  "eos": true
+ },
+ {
+  "workload": "familiar",
+  "prompt_id": "SHORT-familiar-0000",
+  "draft": "on_s6305",
+  "spec_text": "May<|im_end|>",
+  "accepted_per_round": [
+   2
+  ],
+  "eos": true
+ },
+ {
+  "workload": "shifted",
+  "prompt_id": "SHORT-shifted-0000",
+  "draft": "original",
+  "spec_text": "October<|im_end|>",
+  "accepted_per_round": [
+   2
+  ],
+  "eos": true
+ },
+ {
+  "workload": "shifted",
+  "prompt_id": "SHORT-shifted-0000",
+  "draft": "off_s6304",
+  "spec_text": "October<|im_end|>",
+  "accepted_per_round": [
+   2
+  ],
+  "eos": true
+ },
+ {
+  "workload": "shifted",
+  "prompt_id": "SHORT-shifted-0000",
+  "draft": "off_s6305",
+  "spec_text": "October<|im_end|>",
+  "accepted_per_round": [
+   2
+  ],
+  "eos": true
+ },
+ {
+  "workload": "shifted",
+  "prompt_id": "SHORT-shifted-0000",
+  "draft": "on_s6304",
+  "spec_text": "October<|im_end|>",
+  "accepted_per_round": [
+   2
+  ],
+  "eos": true
+ },
+ {
+  "workload": "shifted",
+  "prompt_id": "SHORT-shifted-0000",
+  "draft": "on_s6305",
+  "spec_text": "October<|im_end|>",
+  "accepted_per_round": [
+   2
+  ],
+  "eos": true
+ }
+]

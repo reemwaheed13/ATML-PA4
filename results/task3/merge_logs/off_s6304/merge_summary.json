@@ -1,0 +1,17 @@
+{
+ "adapter_dir": "/content/drive/MyDrive/atml_pa4_results/task3/distill/off_s6304/adapter",
+ "merged_dir": "/content/drive/MyDrive/atml_pa4_results/task3/merged/off_s6304",
+ "dtype": "torch.float16",
+ "verify": {
+  "n_prompts": 8,
+  "n_positions": 590,
+  "max_abs_logit_diff": 0.1953125,
+  "mean_kl_unmerged_to_merged": 3.635923258116236e-05,
+  "argmax_agreement": 1.0
+ },
+ "seconds": {
+  "load_fresh_backbone": 1.3037815499997123,
+  "merge_and_unload": 0.037243869000121776,
+  "save": 2.144868148000114
+ }
+}

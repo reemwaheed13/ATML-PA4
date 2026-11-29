@@ -1,0 +1,46 @@
+{
+ "method": "linear_parallel",
+ "attn_type": "linear",
+ "linear_mode": "parallel",
+ "T": 1024,
+ "B": 4,
+ "H": 4,
+ "d": 32,
+ "layers": 2,
+ "materializes": "(B,H,T,T) linear kernel matrix (linear prefix as a dense matrix)",
+ "n_warmup": 3,
+ "n_rep": 10,
+ "dtype": "float32",
+ "status": "ok",
+ "times_ms": [
+  3.989735000232031,
+  4.036379999888595,
+  3.8892740003575454,
+  3.9313570000558684,
+  3.978852999807714,
+  4.0085729997372255,
+  3.9468100003432482,
+  3.956255000048259,
+  4.00416899992706,
+  4.020885000045382
+ ],
+ "mean_ms": 3.976229100044293,
+ "std_ms": 0.045298372568775905,
+ "median_ms": 3.9842940000198723,
+ "tokens_per_s": 1030121.7301473834,
+ "peak_alloc_mb": 157.91162109375,
+ "peak_alloc_above_inputs_mb": 146.0,
+ "peak_reserved_mb": 172.0,
+ "theory": {
+  "pairs_per_layer_all_heads": 0.0,
+  "state_bytes_per_layer": 16896,
+  "mask_bytes": 0,
+  "linear_kernel_matrix_bytes": 67108864
+ },
+ "env": {
+  "torch": "2.14.1+cu130",
+  "python": "3.13.16",
+  "device": "cuda",
+  "cuda_device": "NVIDIA L4"
+ }
+}

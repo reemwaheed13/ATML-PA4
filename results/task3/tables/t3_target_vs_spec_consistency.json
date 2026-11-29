@@ -1,0 +1,229 @@
+{
+ "paired_over_prompts": [
+  {
+   "draft": "original",
+   "metric": "tv",
+   "teacher_bank": 0.11958362929177953,
+   "exact_spec_bank": 0.11272259326432302,
+   "diff_observed": -0.00686103602745651,
+   "diff_ci_lo": -0.018078251730327274,
+   "diff_ci_hi": 0.004058343848442766,
+   "diff_n_resamples": 2000,
+   "diff_n_units": 120,
+   "diff_statistic": "diff"
+  },
+  {
+   "draft": "original",
+   "metric": "fwd_kl",
+   "teacher_bank": 0.18740667884758466,
+   "exact_spec_bank": 0.16858602149232949,
+   "diff_observed": -0.018820657355255177,
+   "diff_ci_lo": -0.0459887634571107,
+   "diff_ci_hi": 0.006485382514362509,
+   "diff_n_resamples": 2000,
+   "diff_n_units": 120,
+   "diff_statistic": "diff"
+  },
+  {
+   "draft": "original",
+   "metric": "expected_accept",
+   "teacher_bank": 0.8804164262375703,
+   "exact_spec_bank": 0.8872774615682693,
+   "diff_observed": 0.006861035330698928,
+   "diff_ci_lo": -0.0039892406904254996,
+   "diff_ci_hi": 0.018085783722669113,
+   "diff_n_resamples": 2000,
+   "diff_n_units": 120,
+   "diff_statistic": "diff"
+  },
+  {
+   "draft": "off_s6304",
+   "metric": "tv",
+   "teacher_bank": 0.10085663103387016,
+   "exact_spec_bank": 0.10099945655164547,
+   "diff_observed": 0.00014282551777530794,
+   "diff_ci_lo": -0.011008771772136938,
+   "diff_ci_hi": 0.010741412841280842,
+   "diff_n_resamples": 2000,
+   "diff_n_units": 120,
+   "diff_statistic": "diff"
+  },
+  {
+   "draft": "off_s6304",
+   "metric": "fwd_kl",
+   "teacher_bank": 0.1453690101205548,
+   "exact_spec_bank": 0.13988608797072005,
+   "diff_observed": -0.005482922149834757,
+   "diff_ci_lo": -0.033195261911540874,
+   "diff_ci_hi": 0.01952502809848522,
+   "diff_n_resamples": 2000,
+   "diff_n_units": 120,
+   "diff_statistic": "diff"
+  },
+  {
+   "draft": "off_s6304",
+   "metric": "expected_accept",
+   "teacher_bank": 0.8991434267074241,
+   "exact_spec_bank": 0.8990006004276908,
+   "diff_observed": -0.00014282627973327688,
+   "diff_ci_lo": -0.010715566302422985,
+   "diff_ci_hi": 0.01103160657277169,
+   "diff_n_resamples": 2000,
+   "diff_n_units": 120,
+   "diff_statistic": "diff"
+  },
+  {
+   "draft": "off_s6305",
+   "metric": "tv",
+   "teacher_bank": 0.09860612905795318,
+   "exact_spec_bank": 0.09892016956356939,
+   "diff_observed": 0.0003140405056162032,
+   "diff_ci_lo": -0.010011938479110097,
+   "diff_ci_hi": 0.010070587670397993,
+   "diff_n_resamples": 2000,
+   "diff_n_units": 120,
+   "diff_statistic": "diff"
+  },
+  {
+   "draft": "off_s6305",
+   "metric": "fwd_kl",
+   "teacher_bank": 0.14253572485903726,
+   "exact_spec_bank": 0.1396575540786947,
+   "diff_observed": -0.002878170780342554,
+   "diff_ci_lo": -0.02793164826390776,
+   "diff_ci_hi": 0.01978348676307562,
+   "diff_n_resamples": 2000,
+   "diff_n_units": 120,
+   "diff_statistic": "diff"
+  },
+  {
+   "draft": "off_s6305",
+   "metric": "expected_accept",
+   "teacher_bank": 0.9013939274105118,
+   "exact_spec_bank": 0.901079888257356,
+   "diff_observed": -0.00031403915315586506,
+   "diff_ci_lo": -0.01003799781926873,
+   "diff_ci_hi": 0.010027683935169285,
+   "diff_n_resamples": 2000,
+   "diff_n_units": 120,
+   "diff_statistic": "diff"
+  },
+  {
+   "draft": "on_s6304",
+   "metric": "tv",
+   "teacher_bank": 0.11027310861276339,
+   "exact_spec_bank": 0.10939981262237491,
+   "diff_observed": -0.0008732959903884757,
+   "diff_ci_lo": -0.011501887338055378,
+   "diff_ci_hi": 0.00946633333455249,
+   "diff_n_resamples": 2000,
+   "diff_n_units": 120,
+   "diff_statistic": "diff"
+  },
+  {
+   "draft": "on_s6304",
+   "metric": "fwd_kl",
+   "teacher_bank": 0.1457606857095764,
+   "exact_spec_bank": 0.14178099311116016,
+   "diff_observed": -0.00397969259841624,
+   "diff_ci_lo": -0.027162856128362084,
+   "diff_ci_hi": 0.017445902974512012,
+   "diff_n_resamples": 2000,
+   "diff_n_units": 120,
+   "diff_statistic": "diff"
+  },
+  {
+   "draft": "on_s6304",
+   "metric": "expected_accept",
+   "teacher_bank": 0.8897269549306672,
+   "exact_spec_bank": 0.8906002505288206,
+   "diff_observed": 0.0008732955981534118,
+   "diff_ci_lo": -0.009402043495288948,
+   "diff_ci_hi": 0.011503693011589489,
+   "diff_n_resamples": 2000,
+   "diff_n_units": 120,
+   "diff_statistic": "diff"
+  },
+  {
+   "draft": "on_s6305",
+   "metric": "tv",
+   "teacher_bank": 0.10417155169746416,
+   "exact_spec_bank": 0.10399347365753092,
+   "diff_observed": -0.00017807803993323545,
+   "diff_ci_lo": -0.010847586908555223,
+   "diff_ci_hi": 0.010366639046568954,
+   "diff_n_resamples": 2000,
+   "diff_n_units": 120,
+   "diff_statistic": "diff"
+  },
+  {
+   "draft": "on_s6305",
+   "metric": "fwd_kl",
+   "teacher_bank": 0.14679191039835915,
+   "exact_spec_bank": 0.13970573586520338,
+   "diff_observed": -0.00708617453315577,
+   "diff_ci_lo": -0.031931125905343666,
+   "diff_ci_hi": 0.015684314082075962,
+   "diff_n_resamples": 2000,
+   "diff_n_units": 120,
+   "diff_statistic": "diff"
+  },
+  {
+   "draft": "on_s6305",
+   "metric": "expected_accept",
+   "teacher_bank": 0.8958285063916012,
+   "exact_spec_bank": 0.8960065869922538,
+   "diff_observed": 0.0001780806006526081,
+   "diff_ci_lo": -0.010357616221592703,
+   "diff_ci_hi": 0.01085578628013395,
+   "diff_n_resamples": 2000,
+   "diff_n_units": 120,
+   "diff_statistic": "diff"
+  }
+ ],
+ "bank_source_stats": [
+  {
+   "bank": "teacher",
+   "n_prompts": 120,
+   "mean_source_length": 97.5,
+   "frac_full_192": 0.375
+  },
+  {
+   "bank": "original_draft",
+   "n_prompts": 120,
+   "mean_source_length": 106.93333333333334,
+   "frac_full_192": 0.4666666666666667
+  },
+  {
+   "bank": "exact_spec_original_gamma4",
+   "n_prompts": 120,
+   "mean_source_length": 100.5,
+   "frac_full_192": 0.4
+  },
+  {
+   "bank": "student_off_s6304",
+   "n_prompts": 120,
+   "mean_source_length": 98.90833333333333,
+   "frac_full_192": 0.39166666666666666
+  },
+  {
+   "bank": "student_off_s6305",
+   "n_prompts": 120,
+   "mean_source_length": 97.63333333333334,
+   "frac_full_192": 0.39166666666666666
+  },
+  {
+   "bank": "student_on_s6304",
+   "n_prompts": 120,
+   "mean_source_length": 102.20833333333333,
+   "frac_full_192": 0.45
+  },
+  {
+   "bank": "student_on_s6305",
+   "n_prompts": 120,
+   "mean_source_length": 99.95833333333333,
+   "frac_full_192": 0.4166666666666667
+  }
+ ],
+ "note": "teacher and exact_spec banks sample the same target-prefix law; differences should be within sampling uncertainty (CIs cover 0)"
+}

@@ -1,0 +1,90 @@
+{
+ "method": "tiled",
+ "dtype": "fp16",
+ "L": 2048,
+ "B": 2,
+ "H": 4,
+ "d": 64,
+ "tile_size": 128,
+ "limitation": "dense and tiled are Python reference implementations; the tiled backward is autograd through the Python loop and stores every tile's intermediates - it is not FlashAttention and its speed/memory do not characterise a fused tiled kernel",
+ "reference": "dense FP32 on the same FP32 tensors",
+ "output_error": {
+  "max_abs": 0.0016109943389892578,
+  "mean_abs": 2.2599760995944962e-05,
+  "rel_fro": 0.00039179582381621003,
+  "finite": true
+ },
+ "output_finite": true,
+ "forward": {
+  "times_ms": [
+   109.87181199971019,
+   108.73844900015683,
+   108.6872470000344,
+   109.19196600025316,
+   111.10317600014241,
+   112.72618400016654,
+   108.40354400033902,
+   108.88963499974125,
+   110.04065099996296,
+   109.47000099986326
+  ],
+  "mean_ms": 109.712266500037,
+  "std_ms": 1.3278841536206265,
+  "median_ms": 109.47000099986326,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_mem": {
+  "peak_alloc_mb": 51.7822265625,
+  "peak_alloc_above_baseline_mb": 11.5322265625,
+  "peak_reserved_mb": 88.0,
+  "baseline_alloc_mb": 40.25
+ },
+ "grad_error": {
+  "dQ": {
+   "max_abs": 0.0014688968658447266,
+   "mean_abs": 2.68607800535392e-05,
+   "rel_fro": 0.0005138608976267278,
+   "finite": true
+  },
+  "dK": {
+   "max_abs": 0.0016051530838012695,
+   "mean_abs": 2.6406032702652737e-05,
+   "rel_fro": 0.0006167545216158032,
+   "finite": true
+  },
+  "dV": {
+   "max_abs": 0.0034341812133789062,
+   "mean_abs": 2.381536796747241e-05,
+   "rel_fro": 0.0005144024034962058,
+   "finite": true
+  }
+ },
+ "forward_backward": {
+  "times_ms": [
+   326.39980500016463,
+   324.9590460000036,
+   323.0798889999278,
+   324.5634830000199,
+   326.37170999987575,
+   320.7314840001345,
+   342.3538019997068,
+   329.4926309999937,
+   335.7835840001826,
+   326.04914300009114
+  ],
+  "mean_ms": 327.97845770001004,
+  "std_ms": 6.46316727602233,
+  "median_ms": 326.37170999987575,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_backward_mem": {
+  "peak_alloc_mb": 307.556640625,
+  "peak_alloc_above_baseline_mb": 255.306640625,
+  "peak_reserved_mb": 336.0,
+  "baseline_alloc_mb": 52.25
+ },
+ "status": "ok",
+ "reference_available": true
+}

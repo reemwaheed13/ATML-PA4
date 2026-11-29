@@ -1,0 +1,5 @@
+id,context_len,suffix_len,split_vs_full_argmax_agreement,split_vs_full_max_abs_logit_diff,n_mismatches,mismatch_positions,mismatch_margins,mismatch_max_abs_logit_diffs,all_mismatches_near_tie,last_position_argmax_agrees,full_retention_matches_greedy,all_logits_finite,scoring_cache_unchanged,scoring_manual_vs_sdpa_max_abs_err,pass
+KV-2048-start-0-00,2633,34,0.9705882668495178,0.171875,1,[28],[0.03125],[0.171875],True,True,True,True,True,0.009739398956298828,True
+KV-2048-end-0-00,2638,33,0.9696969985961914,0.109375,1,[1],[0.0],[0.03125],True,True,True,True,True,0.00994253158569336,True
+KV-4096-start-0-00,5217,34,1.0,0.111328125,0,[],[],[],True,True,True,True,True,0.012045502662658691,True
+KV-4096-end-0-00,5233,33,1.0,0.109375,0,[],[],[],True,True,True,True,True,0.010519266128540039,True

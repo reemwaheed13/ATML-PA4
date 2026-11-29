@@ -1,0 +1,26 @@
+{
+ "validation": {
+  "chi2_pass": true
+ },
+ "distill": {
+  "runs": 4,
+  "plots": [
+   "t3_distill_loss.png"
+  ]
+ },
+ "alignment": {
+  "n_rows": 120390,
+  "plots": [
+   "t3_expected_acceptance_by_position.png"
+  ]
+ },
+ "spec": {
+  "conditions": 11,
+  "plots": [
+   "t3_acceptance_and_speedup.png"
+  ]
+ },
+ "standalone": {
+  "rows": 15
+ }
+}

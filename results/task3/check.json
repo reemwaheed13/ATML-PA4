@@ -1,0 +1,29 @@
+{
+ "n_prompts_checked": 170,
+ "chat_template_token_mismatches": [],
+ "vocab_equal": true,
+ "eos_tokens": {
+  "151643": "<|endoftext|>",
+  "151645": "<|im_end|>"
+ },
+ "example_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nJanet\u2019s ducks lay 16 eggs per day. She eats three for breakfast every morning and bakes muffins for her friends every day with four. She sells the remainder at the farmers' market daily for $2 per fresh duck egg. How much in dollars does she make every day at the farmers' market?<|im_end|>\n<|im_start|>assistant\n",
+ "splits": {
+  "train_test_text_overlap": 0,
+  "short_train_families": [
+   0,
+   1,
+   2
+  ],
+  "note": "shifted test templates are distinct wordings of the training families (held-out template families for format transfer)"
+ },
+ "supplied_banks": {
+  "mismatched_prompt_ids": [],
+  "counts": {
+   "teacher/math": 2847,
+   "teacher/short": 593,
+   "original_draft/math": 2879,
+   "original_draft/short": 720
+  }
+ },
+ "pass": true
+}

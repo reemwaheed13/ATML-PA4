@@ -1,0 +1,90 @@
+{
+ "method": "sdpa_efficient",
+ "dtype": "fp32",
+ "L": 256,
+ "B": 2,
+ "H": 4,
+ "d": 64,
+ "tile_size": null,
+ "limitation": null,
+ "reference": "dense FP32 on the same FP32 tensors",
+ "output_error": {
+  "max_abs": 1.430511474609375e-06,
+  "mean_abs": 8.82632917864612e-08,
+  "rel_fro": 5.896266088711855e-07,
+  "finite": true
+ },
+ "output_finite": true,
+ "forward": {
+  "times_ms": [
+   0.14222199979485595,
+   0.12931599985677167,
+   0.14510999972117133,
+   0.12901900026918156,
+   0.17513900002086302,
+   0.13164000029064482,
+   0.1257910003005236,
+   0.12382199975036201,
+   0.12350199995125877,
+   0.12491000006775721
+  ],
+  "mean_ms": 0.135047100002339,
+  "std_ms": 0.0159465140608157,
+  "median_ms": 0.12931599985677167,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_mem": {
+  "peak_alloc_mb": 20.7509765625,
+  "peak_alloc_above_baseline_mb": 0.5009765625,
+  "peak_reserved_mb": 46.0,
+  "baseline_alloc_mb": 20.25
+ },
+ "grad_error": {
+  "dQ": {
+   "max_abs": 2.86102294921875e-06,
+   "mean_abs": 1.1477794004122188e-07,
+   "rel_fro": 9.76060164248338e-07,
+   "finite": true
+  },
+  "dK": {
+   "max_abs": 4.5299530029296875e-06,
+   "mean_abs": 9.829523861526468e-08,
+   "rel_fro": 1.0633630154188722e-06,
+   "finite": true
+  },
+  "dV": {
+   "max_abs": 4.0531158447265625e-06,
+   "mean_abs": 8.340627744019002e-08,
+   "rel_fro": 7.687401648581726e-07,
+   "finite": true
+  }
+ },
+ "forward_backward": {
+  "times_ms": [
+   0.5690110001523863,
+   0.6653619998360227,
+   0.6467550001616473,
+   0.6200960001478961,
+   0.7634879998477118,
+   0.6591530000150669,
+   0.8305000001200824,
+   0.6237480001800577,
+   0.7093179997355037,
+   0.7550369996351947
+  ],
+  "mean_ms": 0.684246799983157,
+  "std_ms": 0.07941149701055175,
+  "median_ms": 0.6653619998360227,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_backward_mem": {
+  "peak_alloc_mb": 24.7744140625,
+  "peak_alloc_above_baseline_mb": 1.5244140625,
+  "peak_reserved_mb": 50.0,
+  "baseline_alloc_mb": 23.25
+ },
+ "status": "ok",
+ "reference_available": true
+}

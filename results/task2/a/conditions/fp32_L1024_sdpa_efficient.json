@@ -1,0 +1,90 @@
+{
+ "method": "sdpa_efficient",
+ "dtype": "fp32",
+ "L": 1024,
+ "B": 2,
+ "H": 4,
+ "d": 64,
+ "tile_size": null,
+ "limitation": null,
+ "reference": "dense FP32 on the same FP32 tensors",
+ "output_error": {
+  "max_abs": 1.9073486328125e-06,
+  "mean_abs": 5.783652667901151e-08,
+  "rel_fro": 6.883879564156814e-07,
+  "finite": true
+ },
+ "output_finite": true,
+ "forward": {
+  "times_ms": [
+   0.29049399972791434,
+   0.2982780001730134,
+   0.3026819999831787,
+   0.280497999938234,
+   0.2877970000554342,
+   0.30361299968717503,
+   0.28042799976901733,
+   0.2772200000435987,
+   0.2851819999705185,
+   0.28963800014025765
+  ],
+  "mean_ms": 0.2895829999488342,
+  "std_ms": 0.009348881606581394,
+  "median_ms": 0.28963800014025765,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_mem": {
+  "peak_alloc_mb": 34.2509765625,
+  "peak_alloc_above_baseline_mb": 2.0009765625,
+  "peak_reserved_mb": 74.0,
+  "baseline_alloc_mb": 32.25
+ },
+ "grad_error": {
+  "dQ": {
+   "max_abs": 4.172325134277344e-06,
+   "mean_abs": 7.258529421960702e-08,
+   "rel_fro": 1.0476280749571742e-06,
+   "finite": true
+  },
+  "dK": {
+   "max_abs": 6.67572021484375e-06,
+   "mean_abs": 6.3901019586865e-08,
+   "rel_fro": 1.2627918977159425e-06,
+   "finite": true
+  },
+  "dV": {
+   "max_abs": 6.4373016357421875e-06,
+   "mean_abs": 5.631029864616721e-08,
+   "rel_fro": 1.0469790368006215e-06,
+   "finite": true
+  }
+ },
+ "forward_backward": {
+  "times_ms": [
+   0.8729360001780151,
+   0.8816529998512124,
+   0.8741550000195275,
+   0.8692080000400892,
+   0.8738689998608606,
+   0.8926380000957579,
+   0.8757170003264036,
+   0.8764799999880779,
+   0.8943940001699957,
+   0.9001990001706872
+  ],
+  "mean_ms": 0.8811249000700627,
+  "std_ms": 0.010717790674217003,
+  "median_ms": 0.8764799999880779,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_backward_mem": {
+  "peak_alloc_mb": 50.3447265625,
+  "peak_alloc_above_baseline_mb": 6.0947265625,
+  "peak_reserved_mb": 74.0,
+  "baseline_alloc_mb": 44.25
+ },
+ "status": "ok",
+ "reference_available": true
+}

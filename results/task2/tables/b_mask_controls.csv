@@ -1,0 +1,37 @@
+dense_run,test_cell,dense,dense_testtime_window64,dense_testtime_topk64,trained_window_run,trained_window,partner_note
+dense_K4_mixed_s6304,K4_near,1.0,1.0,1.0,window_K4_near_s6304,1.0,window partner trained on near (PDF grid)
+dense_K4_mixed_s6304,K4_far,1.0,0.015869140625,1.0,window_K4_near_s6304,0.01318359375,window partner trained on near (PDF grid)
+dense_K4_mixed_s6304,K4_mixed,1.0,0.2626953125,1.0,window_K4_near_s6304,0.260498046875,window partner trained on near (PDF grid)
+dense_K4_mixed_s6305,K4_near,1.0,1.0,1.0,window_K4_near_s6305,1.0,window partner trained on near (PDF grid)
+dense_K4_mixed_s6305,K4_far,1.0,0.018310546875,1.0,window_K4_near_s6305,0.0146484375,window partner trained on near (PDF grid)
+dense_K4_mixed_s6305,K4_mixed,1.0,0.260986328125,1.0,window_K4_near_s6305,0.25927734375,window partner trained on near (PDF grid)
+dense_K4_mixed_s6306,K4_near,1.0,1.0,1.0,window_K4_near_s6306,1.0,window partner trained on near (PDF grid)
+dense_K4_mixed_s6306,K4_far,1.0,0.0146484375,1.0,window_K4_near_s6306,0.016357421875,window partner trained on near (PDF grid)
+dense_K4_mixed_s6306,K4_mixed,1.0,0.2607421875,1.0,window_K4_near_s6306,0.259765625,window partner trained on near (PDF grid)
+dense_K8_mixed_s6304,K8_near,1.0,1.0,1.0,window_K8_near_s6304,1.0,window partner trained on near (PDF grid)
+dense_K8_mixed_s6304,K8_far,1.0,0.0162353515625,1.0,window_K8_near_s6304,0.01318359375,window partner trained on near (PDF grid)
+dense_K8_mixed_s6304,K8_mixed,1.0,0.244384765625,1.0,window_K8_near_s6304,0.243408203125,window partner trained on near (PDF grid)
+dense_K8_mixed_s6305,K8_near,1.0,1.0,1.0,window_K8_near_s6305,1.0,window partner trained on near (PDF grid)
+dense_K8_mixed_s6305,K8_far,1.0,0.0162353515625,1.0,window_K8_near_s6305,0.01513671875,window partner trained on near (PDF grid)
+dense_K8_mixed_s6305,K8_mixed,1.0,0.24365234375,1.0,window_K8_near_s6305,0.2440185546875,window partner trained on near (PDF grid)
+dense_K8_mixed_s6306,K8_near,1.0,1.0,1.0,window_K8_near_s6306,1.0,window partner trained on near (PDF grid)
+dense_K8_mixed_s6306,K8_far,1.0,0.0159912109375,1.0,window_K8_near_s6306,0.01611328125,window partner trained on near (PDF grid)
+dense_K8_mixed_s6306,K8_mixed,1.0,0.242919921875,1.0,window_K8_near_s6306,0.244873046875,window partner trained on near (PDF grid)
+dense_K16_mixed_s6304,K16_near,0.99993896484375,0.99993896484375,0.99993896484375,window_K16_mixed_s6304,0.0704345703125,same K and training regime
+dense_K16_mixed_s6304,K16_far,1.0,0.0150146484375,1.0,window_K16_mixed_s6304,0.0155029296875,same K and training regime
+dense_K16_mixed_s6304,K16_mixed,1.0,0.224609375,1.0,window_K16_mixed_s6304,0.0411376953125,same K and training regime
+dense_K16_mixed_s6305,K16_near,1.0,1.0,1.0,window_K16_mixed_s6305,0.0675048828125,same K and training regime
+dense_K16_mixed_s6305,K16_far,1.0,0.01641845703125,1.0,window_K16_mixed_s6305,0.01446533203125,same K and training regime
+dense_K16_mixed_s6305,K16_mixed,1.0,0.22406005859375,1.0,window_K16_mixed_s6305,0.04052734375,same K and training regime
+dense_K16_mixed_s6306,K16_near,1.0,1.0,1.0,window_K16_mixed_s6306,0.06903076171875,same K and training regime
+dense_K16_mixed_s6306,K16_far,1.0,0.0137939453125,1.0,window_K16_mixed_s6306,0.01458740234375,same K and training regime
+dense_K16_mixed_s6306,K16_mixed,1.0,0.225341796875,1.0,window_K16_mixed_s6306,0.04144287109375,same K and training regime
+dense_K16_near_s6304,K16_near,1.0,1.0,1.0,window_K16_near_s6304,1.0,same K and training regime
+dense_K16_near_s6304,K16_far,0.9989013671875,0.01556396484375,0.99896240234375,window_K16_near_s6304,0.01678466796875,same K and training regime
+dense_K16_near_s6304,K16_mixed,0.99951171875,0.2244873046875,0.99951171875,window_K16_near_s6304,0.2254638671875,same K and training regime
+dense_K16_near_s6305,K16_near,1.0,1.0,1.0,window_K16_near_s6305,1.0,same K and training regime
+dense_K16_near_s6305,K16_far,0.9989013671875,0.0159912109375,0.99920654296875,window_K16_near_s6305,0.0169677734375,same K and training regime
+dense_K16_near_s6305,K16_mixed,0.999755859375,0.22381591796875,0.99969482421875,window_K16_near_s6305,0.22454833984375,same K and training regime
+dense_K16_near_s6306,K16_near,1.0,1.0,1.0,window_K16_near_s6306,1.0,same K and training regime
+dense_K16_near_s6306,K16_far,0.9989013671875,0.0162353515625,0.9990234375,window_K16_near_s6306,0.0164794921875,same K and training regime
+dense_K16_near_s6306,K16_mixed,0.99981689453125,0.22552490234375,0.99981689453125,window_K16_near_s6306,0.224609375,same K and training regime

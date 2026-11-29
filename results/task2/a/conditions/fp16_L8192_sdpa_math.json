@@ -1,0 +1,65 @@
+{
+ "method": "sdpa_math",
+ "dtype": "fp16",
+ "L": 8192,
+ "B": 2,
+ "H": 4,
+ "d": 64,
+ "tile_size": null,
+ "limitation": null,
+ "reference": null,
+ "output_error": null,
+ "output_finite": true,
+ "forward": {
+  "times_ms": [
+   146.00152299999536,
+   145.69064700003764,
+   150.434622000148,
+   147.3270640001374,
+   144.36964100013938,
+   146.4625899998282,
+   150.53466899985324,
+   146.40497200002756,
+   145.8686820001276,
+   143.17550300006587
+  ],
+  "mean_ms": 146.62699130003602,
+  "std_ms": 2.337753071141763,
+  "median_ms": 146.40497200002756,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_mem": {
+  "peak_alloc_mb": 4976.31298828125,
+  "peak_alloc_above_baseline_mb": 4928.06298828125,
+  "peak_reserved_mb": 5142.0,
+  "baseline_alloc_mb": 48.25
+ },
+ "forward_backward": {
+  "times_ms": [
+   305.23504399980084,
+   304.5024650000414,
+   307.2728019999431,
+   305.7198590001917,
+   304.6733650000988,
+   302.1596360001695,
+   304.9069599999257,
+   303.70525100011037,
+   304.99615400003677,
+   305.03852199990433
+  ],
+  "mean_ms": 304.82100580002225,
+  "std_ms": 1.3134818722298085,
+  "median_ms": 304.99615400003677,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_backward_mem": {
+  "peak_alloc_mb": 8320.25,
+  "peak_alloc_above_baseline_mb": 8224.0,
+  "peak_reserved_mb": 9238.0,
+  "baseline_alloc_mb": 96.25
+ },
+ "status": "ok",
+ "reference_available": false
+}

@@ -1,0 +1,105 @@
+{
+ "method": "sdpa",
+ "dtype": "fp16",
+ "L": 512,
+ "B": 2,
+ "H": 4,
+ "d": 64,
+ "tile_size": null,
+ "limitation": null,
+ "reference": "dense FP32 on the same FP32 tensors",
+ "output_error": {
+  "max_abs": 0.0017192363739013672,
+  "mean_abs": 4.499767965171486e-05,
+  "rel_fro": 0.00041143668931908906,
+  "finite": true
+ },
+ "output_finite": true,
+ "forward": {
+  "times_ms": [
+   0.07841900014682324,
+   0.07091199995556963,
+   0.09148300023298361,
+   0.07272700031535351,
+   0.09052799987330218,
+   0.07117599989214796,
+   0.06813800018790062,
+   0.06733600002917228,
+   0.06713899983878946,
+   0.0676129998282704
+  ],
+  "mean_ms": 0.07454710003003129,
+  "std_ms": 0.009316262577534415,
+  "median_ms": 0.07117599989214796,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_mem": {
+  "peak_alloc_mb": 22.7666015625,
+  "peak_alloc_above_baseline_mb": 0.5166015625,
+  "peak_reserved_mb": 48.0,
+  "baseline_alloc_mb": 22.25
+ },
+ "grad_error": {
+  "dQ": {
+   "max_abs": 0.0019927024841308594,
+   "mean_abs": 5.142323789186776e-05,
+   "rel_fro": 0.0005446068826131523,
+   "finite": true
+  },
+  "dK": {
+   "max_abs": 0.0017933845520019531,
+   "mean_abs": 4.11159016948659e-05,
+   "rel_fro": 0.0005422050599008799,
+   "finite": true
+  },
+  "dV": {
+   "max_abs": 0.002006053924560547,
+   "mean_abs": 3.6788202123716474e-05,
+   "rel_fro": 0.0004405939835123718,
+   "finite": true
+  }
+ },
+ "forward_backward": {
+  "times_ms": [
+   0.49275399987891433,
+   0.4844099998990714,
+   0.49613699957262725,
+   0.5018189999645983,
+   0.49225499969907105,
+   0.48478299959242577,
+   0.4885029998149548,
+   0.4657700001189369,
+   0.47115100005612476,
+   0.46785899985479773
+  ],
+  "mean_ms": 0.48454409984515223,
+  "std_ms": 0.012408153154645293,
+  "median_ms": 0.4885029998149548,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_backward_mem": {
+  "peak_alloc_mb": 27.7822265625,
+  "peak_alloc_above_baseline_mb": 2.5322265625,
+  "peak_reserved_mb": 52.0,
+  "baseline_alloc_mb": 25.25
+ },
+ "dispatched_forward": {
+  "backend": "flash",
+  "kernels": [
+   "void pytorch_flash::flash_fwd_kernel<Flash_fwd_kernel_traits<64, 128, 128, 4, false, false, cutlass::half_t, Flash_kernel_traits<64, 128, 128, 4, cutlass::half_t> >, false, true, false, false, true, true, false, false>(pytorch_flash::Flash_fwd_params)"
+  ]
+ },
+ "dispatched_backward": {
+  "backend": "flash",
+  "kernels": [
+   "void pytorch_flash::flash_bwd_convert_dq_kernel<Flash_bwd_kernel_traits<64, 64, 128, 8, 2, 4, 4, true, false, cutlass::half_t, Flash_kernel_traits<64, 64, 128, 8, cutlass::half_t> > >(pytorch_flash::Flash_bwd_params, int)",
+   "void pytorch_flash::flash_bwd_dot_do_o_kernel<true, Flash_bwd_kernel_traits<64, 64, 128, 8, 2, 4, 4, true, false, cutlass::half_t, Flash_kernel_traits<64, 64, 128, 8, cutlass::half_t> > >(pytorch_flash::Flash_bwd_params)",
+   "void pytorch_flash::flash_bwd_dq_dk_dv_loop_seqk_parallel_kernel<Flash_bwd_kernel_traits<64, 64, 128, 8, 2, 4, 4, true, false, cutlass::half_t, Flash_kernel_traits<64, 64, 128, 8, cutlass::half_t> >, false, true, false, false, true, true, false>(pytorch_flash::Flash_bwd_params)",
+   "void pytorch_flash::flash_fwd_kernel<Flash_fwd_kernel_traits<64, 128, 128, 4, false, false, cutlass::half_t, Flash_kernel_traits<64, 128, 128, 4, cutlass::half_t> >, false, true, false, false, true, true, false, false>(pytorch_flash::Flash_fwd_params)"
+  ]
+ },
+ "status": "ok",
+ "reference_available": true
+}

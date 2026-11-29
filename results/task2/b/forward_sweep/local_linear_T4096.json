@@ -1,0 +1,46 @@
+{
+ "method": "local_linear",
+ "attn_type": "local_linear",
+ "linear_mode": "parallel",
+ "T": 4096,
+ "B": 4,
+ "H": 4,
+ "d": 32,
+ "layers": 2,
+ "materializes": "dense (T,T) mask for local heads + (B,2,T,T) linear kernel matrix",
+ "n_warmup": 3,
+ "n_rep": 10,
+ "dtype": "float32",
+ "status": "ok",
+ "times_ms": [
+  42.84619899999598,
+  42.98055200024464,
+  43.500266000137344,
+  43.42920099998082,
+  43.219792999934725,
+  43.01369799986787,
+  42.52440000027491,
+  42.83563500030141,
+  43.38781700016625,
+  43.36817700004758
+ ],
+ "mean_ms": 43.11057380009515,
+ "std_ms": 0.32040096905924764,
+ "median_ms": 43.1167454999013,
+ "tokens_per_s": 380045.9737783364,
+ "peak_alloc_mb": 1165.91162109375,
+ "peak_alloc_above_inputs_mb": 1148.0,
+ "peak_reserved_mb": 1712.0,
+ "theory": {
+  "pairs_per_layer_all_heads": 269280.0,
+  "state_bytes_per_layer": 16896,
+  "mask_bytes": 16777216,
+  "linear_kernel_matrix_bytes": 536870912
+ },
+ "env": {
+  "torch": "2.14.1+cu130",
+  "python": "3.13.16",
+  "device": "cuda",
+  "cuda_device": "NVIDIA L4"
+ }
+}

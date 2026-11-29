@@ -1,0 +1,90 @@
+{
+ "method": "sdpa_math",
+ "dtype": "fp32",
+ "L": 4096,
+ "B": 2,
+ "H": 4,
+ "d": 64,
+ "tile_size": null,
+ "limitation": null,
+ "reference": "dense FP32 on the same FP32 tensors",
+ "output_error": {
+  "max_abs": 5.364418029785156e-07,
+  "mean_abs": 1.1953492418115275e-08,
+  "rel_fro": 2.4577718704676954e-07,
+  "finite": true
+ },
+ "output_finite": true,
+ "forward": {
+  "times_ms": [
+   25.585723999938637,
+   25.53337300014391,
+   25.570064000021375,
+   25.556066000262945,
+   25.547226000071532,
+   25.53209200004858,
+   25.58833200009758,
+   25.564914000369754,
+   25.49030499994842,
+   25.518589000057545
+  ],
+  "mean_ms": 25.548668500096028,
+  "std_ms": 0.030812331508398724,
+  "median_ms": 25.556066000262945,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_mem": {
+  "peak_alloc_mb": 1304.28173828125,
+  "peak_alloc_above_baseline_mb": 1224.03173828125,
+  "peak_reserved_mb": 1598.0,
+  "baseline_alloc_mb": 80.25
+ },
+ "grad_error": {
+  "dQ": {
+   "max_abs": 1.430511474609375e-06,
+   "mean_abs": 3.165528283943786e-08,
+   "rel_fro": 7.377959150289826e-07,
+   "finite": true
+  },
+  "dK": {
+   "max_abs": 1.0132789611816406e-05,
+   "mean_abs": 4.464590119823697e-08,
+   "rel_fro": 2.081323145830538e-06,
+   "finite": true
+  },
+  "dV": {
+   "max_abs": 1.6689300537109375e-06,
+   "mean_abs": 1.1374858388535358e-08,
+   "rel_fro": 3.403126811463153e-07,
+   "finite": true
+  }
+ },
+ "forward_backward": {
+  "times_ms": [
+   50.796757000171056,
+   50.75355300004958,
+   50.569003999953566,
+   50.97865699963222,
+   51.07965599972886,
+   52.175088999774744,
+   51.83510699998806,
+   52.00997100018867,
+   51.98734399982641,
+   51.749216000189335
+  ],
+  "mean_ms": 51.39343539995025,
+  "std_ms": 0.6129292078402524,
+  "median_ms": 51.749216000189335,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_backward_mem": {
+  "peak_alloc_mb": 2184.25,
+  "peak_alloc_above_baseline_mb": 2056.0,
+  "peak_reserved_mb": 2622.0,
+  "baseline_alloc_mb": 128.25
+ },
+ "status": "ok",
+ "reference_available": true
+}

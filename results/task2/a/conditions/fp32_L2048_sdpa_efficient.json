@@ -1,0 +1,90 @@
+{
+ "method": "sdpa_efficient",
+ "dtype": "fp32",
+ "L": 2048,
+ "B": 2,
+ "H": 4,
+ "d": 64,
+ "tile_size": null,
+ "limitation": null,
+ "reference": "dense FP32 on the same FP32 tensors",
+ "output_error": {
+  "max_abs": 2.1457672119140625e-06,
+  "mean_abs": 4.669533382184454e-08,
+  "rel_fro": 7.3914378617701e-07,
+  "finite": true
+ },
+ "output_finite": true,
+ "forward": {
+  "times_ms": [
+   0.7478630000150588,
+   0.7304819996534206,
+   0.7731719997536857,
+   0.7351629997174314,
+   0.7287879998330027,
+   0.7337770002777688,
+   0.7398220000141009,
+   0.7727790002718393,
+   0.7445420001204184,
+   0.7658819999960542
+  ],
+  "mean_ms": 0.7472269999652781,
+  "std_ms": 0.01726698474365518,
+  "median_ms": 0.7445420001204184,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_mem": {
+  "peak_alloc_mb": 52.2509765625,
+  "peak_alloc_above_baseline_mb": 4.0009765625,
+  "peak_reserved_mb": 82.0,
+  "baseline_alloc_mb": 48.25
+ },
+ "grad_error": {
+  "dQ": {
+   "max_abs": 2.2649765014648438e-06,
+   "mean_abs": 5.828758986581306e-08,
+   "rel_fro": 1.1017293672921369e-06,
+   "finite": true
+  },
+  "dK": {
+   "max_abs": 8.821487426757812e-06,
+   "mean_abs": 5.344789144601236e-08,
+   "rel_fro": 1.4984839253884275e-06,
+   "finite": true
+  },
+  "dV": {
+   "max_abs": 1.0967254638671875e-05,
+   "mean_abs": 4.742250325762143e-08,
+   "rel_fro": 1.2747835853588185e-06,
+   "finite": true
+  }
+ },
+ "forward_backward": {
+  "times_ms": [
+   2.378098000008322,
+   2.3340549996646587,
+   2.363165000133449,
+   2.333559999897261,
+   2.4320609995811537,
+   2.554023999891797,
+   2.5041490002877254,
+   2.517605999855732,
+   2.561275000061869,
+   2.5198650000675116
+  ],
+  "mean_ms": 2.449785799944948,
+  "std_ms": 0.09166363772332153,
+  "median_ms": 2.5041490002877254,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_backward_mem": {
+  "peak_alloc_mb": 84.4384765625,
+  "peak_alloc_above_baseline_mb": 12.1884765625,
+  "peak_reserved_mb": 102.0,
+  "baseline_alloc_mb": 72.25
+ },
+ "status": "ok",
+ "reference_available": true
+}

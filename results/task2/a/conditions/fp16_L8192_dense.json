@@ -1,0 +1,65 @@
+{
+ "method": "dense",
+ "dtype": "fp16",
+ "L": 8192,
+ "B": 2,
+ "H": 4,
+ "d": 64,
+ "tile_size": null,
+ "limitation": "dense and tiled are Python reference implementations; the tiled backward is autograd through the Python loop and stores every tile's intermediates - it is not FlashAttention and its speed/memory do not characterise a fused tiled kernel",
+ "reference": null,
+ "output_error": null,
+ "output_finite": true,
+ "forward": {
+  "times_ms": [
+   88.73015400013173,
+   88.58207999992374,
+   89.33015399998112,
+   87.60994099998243,
+   90.40637400016749,
+   88.89195500000824,
+   88.85668799985069,
+   88.75491799994961,
+   88.89911800019945,
+   89.53365399997892
+  ],
+  "mean_ms": 88.95950360001734,
+  "std_ms": 0.7178261108923528,
+  "median_ms": 88.89195500000824,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_mem": {
+  "peak_alloc_mb": 3120.625,
+  "peak_alloc_above_baseline_mb": 3072.375,
+  "peak_reserved_mb": 3134.0,
+  "baseline_alloc_mb": 48.25
+ },
+ "forward_backward": {
+  "times_ms": [
+   325.54925799990997,
+   325.217468999881,
+   327.47570500009715,
+   327.4983160001739,
+   327.897480999809,
+   328.01769399998193,
+   327.5209250000444,
+   326.7476670000633,
+   326.9386580000173,
+   328.54069499990146
+  ],
+  "mean_ms": 327.14038679998794,
+  "std_ms": 1.0600477247682683,
+  "median_ms": 327.4983160001739,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_backward_mem": {
+  "peak_alloc_mb": 7320.625,
+  "peak_alloc_above_baseline_mb": 7224.375,
+  "peak_reserved_mb": 12350.0,
+  "baseline_alloc_mb": 96.25
+ },
+ "status": "ok",
+ "reference_available": false
+}

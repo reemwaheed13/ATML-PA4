@@ -1,0 +1,69 @@
+{
+ "method": "on-policy",
+ "seed": 6305,
+ "quota": {
+  "math": 30000,
+  "short": 10000
+ },
+ "scored_tokens": {
+  "math": 30000,
+  "short": 10000
+ },
+ "n_presentations": 805,
+ "updates": 157,
+ "skipped_updates": 1,
+ "skipped_at": [
+  105
+ ],
+ "truncated_by_quota": 1,
+ "presentations_by_category": {
+  "math": 162,
+  "short": 643
+ },
+ "mean_response_len": {
+  "math": 185.320987654321,
+  "short": 15.552099533437014
+ },
+ "eos_rate": {
+  "math": 0.13580246913580246,
+  "short": 0.7060653188180405
+ },
+ "costs_s": {
+  "teacher_scoring_s": 42.947123445995544,
+  "student_rollout_s": 1872.6671662550025,
+  "student_fwd_bwd_s": 136.49147050400063,
+  "optimizer_s": 1.5388313650011014,
+  "teacher_generation_s_pool": 0.0,
+  "wall_train_s": 2061.995243626
+ },
+ "peak_alloc_mb": 4025.22021484375,
+ "params": {
+  "total_params": 495114112,
+  "trainable_adapter_params": 1081344,
+  "backbone_params": 494032768
+ },
+ "settings": {
+  "lr": 0.0003,
+  "weight_decay": 0.01,
+  "tokens_per_update": 256,
+  "grad_clip": 1.0,
+  "lora": {
+   "r": 8,
+   "lora_alpha": 16,
+   "lora_dropout": 0.0,
+   "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj"
+   ],
+   "bias": "none"
+  },
+  "caps": {
+   "math": 192,
+   "short": 32
+  },
+  "precision": "FP16 backbone, FP32 LoRA + AdamW state, FP16 autocast, dynamic GradScaler"
+ },
+ "teacher_pool_note": null
+}

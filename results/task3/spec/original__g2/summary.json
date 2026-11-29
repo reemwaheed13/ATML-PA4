@@ -1,0 +1,14 @@
+{
+ "draft": "original",
+ "gamma": 2,
+ "n_primary": 240,
+ "n_fixed64": 48,
+ "seconds": 920.4567981229998,
+ "warm_setup_s": {
+  "target_load": 10.24924858500026,
+  "draft_load": 1.1880090689996905
+ },
+ "cap": 64,
+ "n_reps": 2,
+ "counterbalance": "(prompt index + rep + gamma) even -> speculative first"
+}

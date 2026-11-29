@@ -1,0 +1,90 @@
+{
+ "method": "sdpa_math",
+ "dtype": "fp32",
+ "L": 1024,
+ "B": 2,
+ "H": 4,
+ "d": 64,
+ "tile_size": null,
+ "limitation": null,
+ "reference": "dense FP32 on the same FP32 tensors",
+ "output_error": {
+  "max_abs": 4.76837158203125e-07,
+  "mean_abs": 1.757328504936595e-08,
+  "rel_fro": 2.0395073363488336e-07,
+  "finite": true
+ },
+ "output_finite": true,
+ "forward": {
+  "times_ms": [
+   1.604010999926686,
+   1.5740479998385126,
+   1.5616770001543046,
+   1.5379440001197509,
+   1.5415160000884498,
+   1.555538000047818,
+   1.5345780002462561,
+   1.5625169999111677,
+   1.5332779998971091,
+   1.5559620001113217
+  ],
+  "mean_ms": 1.5561069000341377,
+  "std_ms": 0.021645074856106852,
+  "median_ms": 1.5559620001113217,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_mem": {
+  "peak_alloc_mb": 110.25830078125,
+  "peak_alloc_above_baseline_mb": 78.00830078125,
+  "peak_reserved_mb": 138.0,
+  "baseline_alloc_mb": 32.25
+ },
+ "grad_error": {
+  "dQ": {
+   "max_abs": 1.2814998626708984e-06,
+   "mean_abs": 3.317457597518114e-08,
+   "rel_fro": 4.539024587302265e-07,
+   "finite": true
+  },
+  "dK": {
+   "max_abs": 4.76837158203125e-06,
+   "mean_abs": 4.256352426068588e-08,
+   "rel_fro": 1.0191077990384656e-06,
+   "finite": true
+  },
+  "dV": {
+   "max_abs": 1.1920928955078125e-06,
+   "mean_abs": 1.6474077213501914e-08,
+   "rel_fro": 2.642816241404944e-07,
+   "finite": true
+  }
+ },
+ "forward_backward": {
+  "times_ms": [
+   3.1937640001160617,
+   3.1865949999883014,
+   3.2294309999088,
+   3.2217069997386716,
+   3.2025539999267494,
+   3.2024320003074536,
+   3.2235039998340653,
+   3.282079999735288,
+   3.2557790000282694,
+   3.2490700000380457
+  ],
+  "mean_ms": 3.2246915999621706,
+  "std_ms": 0.030332182908564174,
+  "median_ms": 3.2235039998340653,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_backward_mem": {
+  "peak_alloc_mb": 174.25,
+  "peak_alloc_above_baseline_mb": 130.0,
+  "peak_reserved_mb": 202.0,
+  "baseline_alloc_mb": 44.25
+ },
+ "status": "ok",
+ "reference_available": true
+}

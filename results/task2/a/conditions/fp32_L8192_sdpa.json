@@ -1,0 +1,78 @@
+{
+ "method": "sdpa",
+ "dtype": "fp32",
+ "L": 8192,
+ "B": 2,
+ "H": 4,
+ "d": 64,
+ "tile_size": null,
+ "limitation": null,
+ "reference": null,
+ "output_error": null,
+ "output_finite": true,
+ "forward": {
+  "times_ms": [
+   25.929070000074717,
+   24.62853800011544,
+   24.350290000029418,
+   24.264927000103853,
+   24.56411600019237,
+   23.996369999849776,
+   24.020064000069397,
+   25.023320999935095,
+   24.58188700006758,
+   24.249699999927543
+  ],
+  "mean_ms": 24.56082830003652,
+  "std_ms": 0.5706475564806514,
+  "median_ms": 24.56411600019237,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_mem": {
+  "peak_alloc_mb": 96.2509765625,
+  "peak_alloc_above_baseline_mb": 16.0009765625,
+  "peak_reserved_mb": 102.0,
+  "baseline_alloc_mb": 80.25
+ },
+ "forward_backward": {
+  "times_ms": [
+   103.15994400002637,
+   101.65503600001102,
+   101.73637599996255,
+   101.96047799990993,
+   103.07649600008517,
+   101.899536000019,
+   101.56166699994174,
+   101.74192199997378,
+   101.3370330001635,
+   101.563140999815
+  ],
+  "mean_ms": 101.9691628999908,
+  "std_ms": 0.6310545261215704,
+  "median_ms": 101.74192199997378,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_backward_mem": {
+  "peak_alloc_mb": 225.0009765625,
+  "peak_alloc_above_baseline_mb": 48.7509765625,
+  "peak_reserved_mb": 248.0,
+  "baseline_alloc_mb": 176.25
+ },
+ "dispatched_forward": {
+  "backend": "efficient",
+  "kernels": [
+   "fmha_cutlassF_f32_aligned_64x64_rf_sm75(PyTorchMemEffAttention::AttentionKernel<float, cutlass::arch::Sm75, true, 64, 64, 64, true, true>::Params)"
+  ]
+ },
+ "dispatched_backward": {
+  "backend": "efficient",
+  "kernels": [
+   "fmha_cutlassB_f32_aligned_64x64_k64_sm75(PyTorchMemEffAttention::AttentionBackwardKernel<cutlass::arch::Sm75, float, true, false, false, 64, 64, 64, false>::Params)",
+   "fmha_cutlassF_f32_aligned_64x64_rf_sm75(PyTorchMemEffAttention::AttentionKernel<float, cutlass::arch::Sm75, true, 64, 64, 64, true, true>::Params)"
+  ]
+ },
+ "status": "ok",
+ "reference_available": false
+}

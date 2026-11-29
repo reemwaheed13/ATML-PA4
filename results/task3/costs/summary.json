@@ -1,0 +1,100 @@
+{
+ "rows": [
+  {
+   "model": "target",
+   "cache_len": 64,
+   "decode_step_ms": 30.842842000311066,
+   "verify_3_tokens_ms": 35.593724999671394,
+   "verify_5_tokens_ms": 35.69720799987408
+  },
+  {
+   "model": "original",
+   "cache_len": 64,
+   "decode_step_ms": 25.219920999916212,
+   "verify_3_tokens_ms": 30.059711999911087,
+   "verify_5_tokens_ms": 30.513888000314182
+  },
+  {
+   "model": "merged_off_s6304",
+   "cache_len": 64,
+   "decode_step_ms": 26.074205999975675,
+   "verify_3_tokens_ms": 30.429917999754252,
+   "verify_5_tokens_ms": 31.79227600003287
+  },
+  {
+   "model": "unmerged_off_s6304",
+   "cache_len": 64,
+   "decode_step_ms": 43.48983199997747,
+   "verify_3_tokens_ms": 49.611731999902986,
+   "verify_5_tokens_ms": 47.61738000024707
+  },
+  {
+   "model": "target",
+   "cache_len": 256,
+   "decode_step_ms": 30.23235199998453,
+   "verify_3_tokens_ms": 36.262686000100075,
+   "verify_5_tokens_ms": 36.23513399998046
+  },
+  {
+   "model": "original",
+   "cache_len": 256,
+   "decode_step_ms": 25.518800000099873,
+   "verify_3_tokens_ms": 30.309704000046622,
+   "verify_5_tokens_ms": 30.237646999921708
+  },
+  {
+   "model": "merged_off_s6304",
+   "cache_len": 256,
+   "decode_step_ms": 25.296714999967662,
+   "verify_3_tokens_ms": 30.179907999809075,
+   "verify_5_tokens_ms": 30.174728000019968
+  },
+  {
+   "model": "unmerged_off_s6304",
+   "cache_len": 256,
+   "decode_step_ms": 42.08597400020153,
+   "verify_3_tokens_ms": 47.65439500033608,
+   "verify_5_tokens_ms": 47.303233000093314
+  },
+  {
+   "model": "target",
+   "cache_len": 1024,
+   "decode_step_ms": 30.61768799989295,
+   "verify_3_tokens_ms": 36.45119699967836,
+   "verify_5_tokens_ms": 36.05330599975787
+  },
+  {
+   "model": "original",
+   "cache_len": 1024,
+   "decode_step_ms": 25.341731000025902,
+   "verify_3_tokens_ms": 30.32517600013307,
+   "verify_5_tokens_ms": 30.41333700002724
+  },
+  {
+   "model": "merged_off_s6304",
+   "cache_len": 1024,
+   "decode_step_ms": 25.560808000136603,
+   "verify_3_tokens_ms": 30.42804899996554,
+   "verify_5_tokens_ms": 30.580197000290354
+  },
+  {
+   "model": "unmerged_off_s6304",
+   "cache_len": 1024,
+   "decode_step_ms": 42.9493309998179,
+   "verify_3_tokens_ms": 48.93096399973729,
+   "verify_5_tokens_ms": 47.558527999626676
+  }
+ ],
+ "models": [
+  "target",
+  "original",
+  "merged_off_s6304",
+  "unmerged_off_s6304"
+ ],
+ "lengths": [
+  64,
+  256,
+  1024
+ ],
+ "note": "median of 10 synchronized reps after 3 warm-ups"
+}

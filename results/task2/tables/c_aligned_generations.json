@@ -1,0 +1,377 @@
+{
+ "selection_rule": "first case (-00) of every (length, position) cell with 8 distractors",
+ "cases": [
+  {
+   "id": "KV-2048-end-8-00",
+   "code": "33634",
+   "evidence_token_span": [
+    2344,
+    2369
+   ],
+   "mask_window": [
+    2328,
+    2386
+   ],
+   "methods": {
+    "fp16": {
+     "generation": "33634",
+     "extracted": "33634",
+     "exact_match": 1,
+     "n_fp16_positions": null,
+     "selection_mask_window": null,
+     "evidence_retained_frac": null
+    },
+    "sink_recent": {
+     "generation": "33634",
+     "extracted": "33634",
+     "exact_match": 1,
+     "n_fp16_positions": 773,
+     "selection_mask_window": "1111111111111111111111111111111111111111111111111111111111",
+     "evidence_retained_frac": 1.0
+    },
+    "question_aware": {
+     "generation": "33634",
+     "extracted": "33634",
+     "exact_match": 1,
+     "n_fp16_positions": 773,
+     "selection_mask_window": "1100000011000011111111111111111111111111111111111111111111",
+     "evidence_retained_frac": 1.0
+    },
+    "int4_tokenwise": {
+     "generation": "8 parcels  warehouse  warehouse 3 warehouse  warehouse  warehouse  warehouse ",
+     "extracted": null,
+     "exact_match": 0,
+     "n_fp16_positions": null,
+     "selection_mask_window": null,
+     "evidence_retained_frac": null
+    },
+    "int4_channelwise": {
+     "generation": "33634",
+     "extracted": "33634",
+     "exact_match": 1,
+     "n_fp16_positions": null,
+     "selection_mask_window": null,
+     "evidence_retained_frac": null
+    },
+    "hybrid": {
+     "generation": "33634",
+     "extracted": "33634",
+     "exact_match": 1,
+     "n_fp16_positions": 374,
+     "selection_mask_window": "0000000000000001111111111111111111111111111111001111100001",
+     "evidence_retained_frac": 1.0
+    }
+   }
+  },
+  {
+   "id": "KV-2048-middle-8-00",
+   "code": "84561",
+   "evidence_token_span": [
+    1271,
+    1297
+   ],
+   "mask_window": [
+    1255,
+    1314
+   ],
+   "methods": {
+    "fp16": {
+     "generation": "84561",
+     "extracted": "84561",
+     "exact_match": 1,
+     "n_fp16_positions": null,
+     "selection_mask_window": null,
+     "evidence_retained_frac": null
+    },
+    "sink_recent": {
+     "generation": "20488",
+     "extracted": "20488",
+     "exact_match": 0,
+     "n_fp16_positions": 772,
+     "selection_mask_window": "00000000000000000000000000000000000000000000000000000000000",
+     "evidence_retained_frac": 0.0
+    },
+    "question_aware": {
+     "generation": "84561",
+     "extracted": "84561",
+     "exact_match": 1,
+     "n_fp16_positions": 772,
+     "selection_mask_window": "00000000000000011111111111111111111111111111111001111100000",
+     "evidence_retained_frac": 1.0
+    },
+    "int4_tokenwise": {
+     "generation": " river river river river river river river river river river river river river river river river",
+     "extracted": null,
+     "exact_match": 0,
+     "n_fp16_positions": null,
+     "selection_mask_window": null,
+     "evidence_retained_frac": null
+    },
+    "int4_channelwise": {
+     "generation": "84561",
+     "extracted": "84561",
+     "exact_match": 1,
+     "n_fp16_positions": null,
+     "selection_mask_window": null,
+     "evidence_retained_frac": null
+    },
+    "hybrid": {
+     "generation": "16524",
+     "extracted": "16524",
+     "exact_match": 0,
+     "n_fp16_positions": 373,
+     "selection_mask_window": "00000000000000001111111111111111111111000111100000011000000",
+     "evidence_retained_frac": 0.8888888888888888
+    }
+   }
+  },
+  {
+   "id": "KV-2048-start-8-00",
+   "code": "67030",
+   "evidence_token_span": [
+    241,
+    267
+   ],
+   "mask_window": [
+    225,
+    284
+   ],
+   "methods": {
+    "fp16": {
+     "generation": "67030",
+     "extracted": "67030",
+     "exact_match": 1,
+     "n_fp16_positions": null,
+     "selection_mask_window": null,
+     "evidence_retained_frac": null
+    },
+    "sink_recent": {
+     "generation": "74262",
+     "extracted": "74262",
+     "exact_match": 0,
+     "n_fp16_positions": 766,
+     "selection_mask_window": "00000000000000000000000000000000000000000000000000000000000",
+     "evidence_retained_frac": 0.0
+    },
+    "question_aware": {
+     "generation": "67030",
+     "extracted": "67030",
+     "exact_match": 1,
+     "n_fp16_positions": 766,
+     "selection_mask_window": "11000000010101111111111111111111111111111111111111111111111",
+     "evidence_retained_frac": 1.0
+    },
+    "int4_tokenwise": {
+     "generation": " warehouse warehouse warehouse  warehouse  parcel  warehouse parcels 8 warehouse  warehouse ",
+     "extracted": null,
+     "exact_match": 0,
+     "n_fp16_positions": null,
+     "selection_mask_window": null,
+     "evidence_retained_frac": null
+    },
+    "int4_channelwise": {
+     "generation": "67030",
+     "extracted": "67030",
+     "exact_match": 1,
+     "n_fp16_positions": null,
+     "selection_mask_window": null,
+     "evidence_retained_frac": null
+    },
+    "hybrid": {
+     "generation": "67030",
+     "extracted": "67030",
+     "exact_match": 1,
+     "n_fp16_positions": 367,
+     "selection_mask_window": "00000000000000111111111111111111111111111111111111111101111",
+     "evidence_retained_frac": 1.0
+    }
+   }
+  },
+  {
+   "id": "KV-4096-end-8-00",
+   "code": "59145",
+   "evidence_token_span": [
+    4694,
+    4719
+   ],
+   "mask_window": [
+    4678,
+    4736
+   ],
+   "methods": {
+    "fp16": {
+     "generation": "59145",
+     "extracted": "59145",
+     "exact_match": 1,
+     "n_fp16_positions": null,
+     "selection_mask_window": null,
+     "evidence_retained_frac": null
+    },
+    "sink_recent": {
+     "generation": "59145",
+     "extracted": "59145",
+     "exact_match": 1,
+     "n_fp16_positions": 1474,
+     "selection_mask_window": "1111111111111111111111111111111111111111111111111111111111",
+     "evidence_retained_frac": 1.0
+    },
+    "question_aware": {
+     "generation": "59145",
+     "extracted": "59145",
+     "exact_match": 1,
+     "n_fp16_positions": 1474,
+     "selection_mask_window": "1000011100000011111111111111111111111111111111111111111111",
+     "evidence_retained_frac": 1.0
+    },
+    "int4_tokenwise": {
+     "generation": "                ",
+     "extracted": null,
+     "exact_match": 0,
+     "n_fp16_positions": null,
+     "selection_mask_window": null,
+     "evidence_retained_frac": null
+    },
+    "int4_channelwise": {
+     "generation": "59145",
+     "extracted": "59145",
+     "exact_match": 1,
+     "n_fp16_positions": null,
+     "selection_mask_window": null,
+     "evidence_retained_frac": null
+    },
+    "hybrid": {
+     "generation": "59145",
+     "extracted": "59145",
+     "exact_match": 1,
+     "n_fp16_positions": 721,
+     "selection_mask_window": "0000000000000001111111111111111111111111111111111111110111",
+     "evidence_retained_frac": 1.0
+    }
+   }
+  },
+  {
+   "id": "KV-4096-middle-8-00",
+   "code": "73510",
+   "evidence_token_span": [
+    2506,
+    2532
+   ],
+   "mask_window": [
+    2490,
+    2549
+   ],
+   "methods": {
+    "fp16": {
+     "generation": "73510",
+     "extracted": "73510",
+     "exact_match": 1,
+     "n_fp16_positions": null,
+     "selection_mask_window": null,
+     "evidence_retained_frac": null
+    },
+    "sink_recent": {
+     "generation": "62526",
+     "extracted": "62526",
+     "exact_match": 0,
+     "n_fp16_positions": 1482,
+     "selection_mask_window": "00000000000000000000000000000000000000000000000000000000000",
+     "evidence_retained_frac": 0.0
+    },
+    "question_aware": {
+     "generation": "73510",
+     "extracted": "73510",
+     "exact_match": 1,
+     "n_fp16_positions": 1482,
+     "selection_mask_window": "10000000100000011111111111111111111111111111111111111110001",
+     "evidence_retained_frac": 1.0
+    },
+    "int4_tokenwise": {
+     "generation": "  river  river warehouse  river  river river river river river river river river",
+     "extracted": null,
+     "exact_match": 0,
+     "n_fp16_positions": null,
+     "selection_mask_window": null,
+     "evidence_retained_frac": null
+    },
+    "int4_channelwise": {
+     "generation": "73510",
+     "extracted": "73510",
+     "exact_match": 1,
+     "n_fp16_positions": null,
+     "selection_mask_window": null,
+     "evidence_retained_frac": null
+    },
+    "hybrid": {
+     "generation": "73510",
+     "extracted": "73510",
+     "exact_match": 1,
+     "n_fp16_positions": 729,
+     "selection_mask_window": "00000000000000011111111111111111111111111111111010111000000",
+     "evidence_retained_frac": 1.0
+    }
+   }
+  },
+  {
+   "id": "KV-4096-start-8-00",
+   "code": "21406",
+   "evidence_token_span": [
+    435,
+    461
+   ],
+   "mask_window": [
+    419,
+    478
+   ],
+   "methods": {
+    "fp16": {
+     "generation": "21406",
+     "extracted": "21406",
+     "exact_match": 1,
+     "n_fp16_positions": null,
+     "selection_mask_window": null,
+     "evidence_retained_frac": null
+    },
+    "sink_recent": {
+     "generation": "15576",
+     "extracted": "15576",
+     "exact_match": 0,
+     "n_fp16_positions": 1474,
+     "selection_mask_window": "00000000000000000000000000000000000000000000000000000000000",
+     "evidence_retained_frac": 0.0
+    },
+    "question_aware": {
+     "generation": "21406",
+     "extracted": "21406",
+     "exact_match": 1,
+     "n_fp16_positions": 1474,
+     "selection_mask_window": "11000000110100111111111111111111111111111111111111111110011",
+     "evidence_retained_frac": 1.0
+    },
+    "int4_tokenwise": {
+     "generation": " 6 river   river river  river   river river river river river",
+     "extracted": null,
+     "exact_match": 0,
+     "n_fp16_positions": null,
+     "selection_mask_window": null,
+     "evidence_retained_frac": null
+    },
+    "int4_channelwise": {
+     "generation": "21406",
+     "extracted": "21406",
+     "exact_match": 1,
+     "n_fp16_positions": null,
+     "selection_mask_window": null,
+     "evidence_retained_frac": null
+    },
+    "hybrid": {
+     "generation": "21406",
+     "extracted": "21406",
+     "exact_match": 1,
+     "n_fp16_positions": 721,
+     "selection_mask_window": "01000000010000011111111111111111111111111111111001111100001",
+     "evidence_retained_frac": 1.0
+    }
+   }
+  }
+ ]
+}

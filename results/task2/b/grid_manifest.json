@@ -1,0 +1,588 @@
+{
+ "n_runs": 42,
+ "grid": [
+  {
+   "run": "dense_K4_mixed_s6304",
+   "step": "B1",
+   "attn_type": "dense",
+   "K": 4,
+   "train_regime": "mixed",
+   "seed": 6304
+  },
+  {
+   "run": "dense_K4_mixed_s6305",
+   "step": "B1",
+   "attn_type": "dense",
+   "K": 4,
+   "train_regime": "mixed",
+   "seed": 6305
+  },
+  {
+   "run": "dense_K4_mixed_s6306",
+   "step": "B1",
+   "attn_type": "dense",
+   "K": 4,
+   "train_regime": "mixed",
+   "seed": 6306
+  },
+  {
+   "run": "dense_K8_mixed_s6304",
+   "step": "B1",
+   "attn_type": "dense",
+   "K": 8,
+   "train_regime": "mixed",
+   "seed": 6304
+  },
+  {
+   "run": "dense_K8_mixed_s6305",
+   "step": "B1",
+   "attn_type": "dense",
+   "K": 8,
+   "train_regime": "mixed",
+   "seed": 6305
+  },
+  {
+   "run": "dense_K8_mixed_s6306",
+   "step": "B1",
+   "attn_type": "dense",
+   "K": 8,
+   "train_regime": "mixed",
+   "seed": 6306
+  },
+  {
+   "run": "dense_K16_mixed_s6304",
+   "step": "B1",
+   "attn_type": "dense",
+   "K": 16,
+   "train_regime": "mixed",
+   "seed": 6304
+  },
+  {
+   "run": "dense_K16_mixed_s6305",
+   "step": "B1",
+   "attn_type": "dense",
+   "K": 16,
+   "train_regime": "mixed",
+   "seed": 6305
+  },
+  {
+   "run": "dense_K16_mixed_s6306",
+   "step": "B1",
+   "attn_type": "dense",
+   "K": 16,
+   "train_regime": "mixed",
+   "seed": 6306
+  },
+  {
+   "run": "dense_K16_near_s6304",
+   "step": "B1",
+   "attn_type": "dense",
+   "K": 16,
+   "train_regime": "near",
+   "seed": 6304
+  },
+  {
+   "run": "dense_K16_near_s6305",
+   "step": "B1",
+   "attn_type": "dense",
+   "K": 16,
+   "train_regime": "near",
+   "seed": 6305
+  },
+  {
+   "run": "dense_K16_near_s6306",
+   "step": "B1",
+   "attn_type": "dense",
+   "K": 16,
+   "train_regime": "near",
+   "seed": 6306
+  },
+  {
+   "run": "window_K4_near_s6304",
+   "step": "B1",
+   "attn_type": "window",
+   "K": 4,
+   "train_regime": "near",
+   "seed": 6304
+  },
+  {
+   "run": "window_K4_near_s6305",
+   "step": "B1",
+   "attn_type": "window",
+   "K": 4,
+   "train_regime": "near",
+   "seed": 6305
+  },
+  {
+   "run": "window_K4_near_s6306",
+   "step": "B1",
+   "attn_type": "window",
+   "K": 4,
+   "train_regime": "near",
+   "seed": 6306
+  },
+  {
+   "run": "window_K8_near_s6304",
+   "step": "B1",
+   "attn_type": "window",
+   "K": 8,
+   "train_regime": "near",
+   "seed": 6304
+  },
+  {
+   "run": "window_K8_near_s6305",
+   "step": "B1",
+   "attn_type": "window",
+   "K": 8,
+   "train_regime": "near",
+   "seed": 6305
+  },
+  {
+   "run": "window_K8_near_s6306",
+   "step": "B1",
+   "attn_type": "window",
+   "K": 8,
+   "train_regime": "near",
+   "seed": 6306
+  },
+  {
+   "run": "window_K16_near_s6304",
+   "step": "B1",
+   "attn_type": "window",
+   "K": 16,
+   "train_regime": "near",
+   "seed": 6304
+  },
+  {
+   "run": "window_K16_near_s6305",
+   "step": "B1",
+   "attn_type": "window",
+   "K": 16,
+   "train_regime": "near",
+   "seed": 6305
+  },
+  {
+   "run": "window_K16_near_s6306",
+   "step": "B1",
+   "attn_type": "window",
+   "K": 16,
+   "train_regime": "near",
+   "seed": 6306
+  },
+  {
+   "run": "window_K16_mixed_s6304",
+   "step": "B1",
+   "attn_type": "window",
+   "K": 16,
+   "train_regime": "mixed",
+   "seed": 6304
+  },
+  {
+   "run": "window_K16_mixed_s6305",
+   "step": "B1",
+   "attn_type": "window",
+   "K": 16,
+   "train_regime": "mixed",
+   "seed": 6305
+  },
+  {
+   "run": "window_K16_mixed_s6306",
+   "step": "B1",
+   "attn_type": "window",
+   "K": 16,
+   "train_regime": "mixed",
+   "seed": 6306
+  },
+  {
+   "run": "linear_K4_mixed_s6304",
+   "step": "B2",
+   "attn_type": "linear",
+   "K": 4,
+   "train_regime": "mixed",
+   "seed": 6304
+  },
+  {
+   "run": "linear_K4_mixed_s6305",
+   "step": "B2",
+   "attn_type": "linear",
+   "K": 4,
+   "train_regime": "mixed",
+   "seed": 6305
+  },
+  {
+   "run": "linear_K4_mixed_s6306",
+   "step": "B2",
+   "attn_type": "linear",
+   "K": 4,
+   "train_regime": "mixed",
+   "seed": 6306
+  },
+  {
+   "run": "linear_K8_mixed_s6304",
+   "step": "B2",
+   "attn_type": "linear",
+   "K": 8,
+   "train_regime": "mixed",
+   "seed": 6304
+  },
+  {
+   "run": "linear_K8_mixed_s6305",
+   "step": "B2",
+   "attn_type": "linear",
+   "K": 8,
+   "train_regime": "mixed",
+   "seed": 6305
+  },
+  {
+   "run": "linear_K8_mixed_s6306",
+   "step": "B2",
+   "attn_type": "linear",
+   "K": 8,
+   "train_regime": "mixed",
+   "seed": 6306
+  },
+  {
+   "run": "linear_K16_mixed_s6304",
+   "step": "B2",
+   "attn_type": "linear",
+   "K": 16,
+   "train_regime": "mixed",
+   "seed": 6304
+  },
+  {
+   "run": "linear_K16_mixed_s6305",
+   "step": "B2",
+   "attn_type": "linear",
+   "K": 16,
+   "train_regime": "mixed",
+   "seed": 6305
+  },
+  {
+   "run": "linear_K16_mixed_s6306",
+   "step": "B2",
+   "attn_type": "linear",
+   "K": 16,
+   "train_regime": "mixed",
+   "seed": 6306
+  },
+  {
+   "run": "dilated_K4_mixed_s6304",
+   "step": "B2",
+   "attn_type": "dilated",
+   "K": 4,
+   "train_regime": "mixed",
+   "seed": 6304
+  },
+  {
+   "run": "dilated_K4_mixed_s6305",
+   "step": "B2",
+   "attn_type": "dilated",
+   "K": 4,
+   "train_regime": "mixed",
+   "seed": 6305
+  },
+  {
+   "run": "dilated_K4_mixed_s6306",
+   "step": "B2",
+   "attn_type": "dilated",
+   "K": 4,
+   "train_regime": "mixed",
+   "seed": 6306
+  },
+  {
+   "run": "dilated_K16_mixed_s6304",
+   "step": "B2",
+   "attn_type": "dilated",
+   "K": 16,
+   "train_regime": "mixed",
+   "seed": 6304
+  },
+  {
+   "run": "dilated_K16_mixed_s6305",
+   "step": "B2",
+   "attn_type": "dilated",
+   "K": 16,
+   "train_regime": "mixed",
+   "seed": 6305
+  },
+  {
+   "run": "dilated_K16_mixed_s6306",
+   "step": "B2",
+   "attn_type": "dilated",
+   "K": 16,
+   "train_regime": "mixed",
+   "seed": 6306
+  },
+  {
+   "run": "local_linear_K16_mixed_s6304",
+   "step": "B3",
+   "attn_type": "local_linear",
+   "K": 16,
+   "train_regime": "mixed",
+   "seed": 6304
+  },
+  {
+   "run": "local_linear_K16_mixed_s6305",
+   "step": "B3",
+   "attn_type": "local_linear",
+   "K": 16,
+   "train_regime": "mixed",
+   "seed": 6305
+  },
+  {
+   "run": "local_linear_K16_mixed_s6306",
+   "step": "B3",
+   "attn_type": "local_linear",
+   "K": 16,
+   "train_regime": "mixed",
+   "seed": 6306
+  }
+ ],
+ "configs": [
+  [
+   "B1",
+   "dense",
+   4,
+   "mixed"
+  ],
+  [
+   "B1",
+   "dense",
+   8,
+   "mixed"
+  ],
+  [
+   "B1",
+   "dense",
+   16,
+   "mixed"
+  ],
+  [
+   "B1",
+   "dense",
+   16,
+   "near"
+  ],
+  [
+   "B1",
+   "window",
+   4,
+   "near"
+  ],
+  [
+   "B1",
+   "window",
+   8,
+   "near"
+  ],
+  [
+   "B1",
+   "window",
+   16,
+   "near"
+  ],
+  [
+   "B1",
+   "window",
+   16,
+   "mixed"
+  ],
+  [
+   "B2",
+   "linear",
+   4,
+   "mixed"
+  ],
+  [
+   "B2",
+   "linear",
+   8,
+   "mixed"
+  ],
+  [
+   "B2",
+   "linear",
+   16,
+   "mixed"
+  ],
+  [
+   "B2",
+   "dilated",
+   4,
+   "mixed"
+  ],
+  [
+   "B2",
+   "dilated",
+   16,
+   "mixed"
+  ],
+  [
+   "B3",
+   "local_linear",
+   16,
+   "mixed"
+  ]
+ ],
+ "seeds": [
+  6304,
+  6305,
+  6306
+ ],
+ "b3": {
+  "name": "local_linear",
+  "description": "Head-split local/global hybrid: in every block heads 0,1 are causal softmax attention over the preceding W=33 positions (K/V buffer stored in FP16), heads 2,3 are causal ELU+1 linear attention (FP32 state). Same q/k/v/o projections, norms, MLP, optimizer and 4,500-update budget as every other run.",
+  "motivation": "B2 linear attention compresses all K associations into a d x d state per head, so recall should degrade with K (associative interference). An exact local path gives softmax retrieval for nearby pairs at no extra persistent state if the state budget is re-split between a small FP16 buffer and fewer linear heads (cf. Based, Arora et al. 2024 / Zoology).",
+  "comparator": "linear (B2) at K=16 mixed, seeds 6304-6306",
+  "state_matching": "linear: 4 heads x (32*32+32) x 4 B = 16,896 B/layer. local_linear: 2 linear heads x 1,056 x 4 B = 8,448 B + 2 local heads x 33 tokens x (K+V) x 32 x 2 B (FP16) = 8,448 B -> 16,896 B/layer, exactly equal. Allowed adjustment: FP16 precision for the local K/V buffer; W=33 is the window that makes the totals equal.",
+  "trainable_params": "identical to every other operator (no new parameters; 0% difference, within the 5% limit)",
+  "attended_positions": "local heads: min(i+1, 33) positions; linear heads: fixed state of 32x32+32",
+  "prediction": "PREDICTION (recorded before evaluation): relative to linear K=16 mixed, local_linear will raise accuracy on the near regime and the [0,32) distance bin substantially (exact softmax retrieval inside the 33-token window), help [32,64) partially through the two-layer local path (receptive field 64), and leave the far regime / [128,256) bin within a few points of the linear baseline because the remaining linear state is half as large. It will stay below dense K=16 mixed overall.",
+  "dev_selection_rule": "No hyperparameter is selected on the development set: W=33 is fixed by the state-byte equality, head split fixed a priori, final (update-4,500) checkpoint reported. Development accuracy is used only for learning curves."
+ },
+ "data_check": {
+  "n_test": 9216,
+  "n_dev": 2304,
+  "test_counts": {
+   "K4_far": 1024,
+   "K4_mixed": 1024,
+   "K4_near": 1024,
+   "K8_far": 1024,
+   "K8_mixed": 1024,
+   "K8_near": 1024,
+   "K16_far": 1024,
+   "K16_mixed": 1024,
+   "K16_near": 1024
+  },
+  "regenerated_and_matched": 36,
+  "invariants": "passed"
+ },
+ "n_updates": 4500,
+ "theory_T256": {
+  "dense": {
+   "access": {
+    "T": 256,
+    "mean_positions_per_query_per_head": [
+     128.5,
+     128.5,
+     128.5,
+     128.5
+    ],
+    "max_positions_per_query_per_head": [
+     256.0,
+     256.0,
+     256.0,
+     256.0
+    ],
+    "attended_pairs_total": 263168.0,
+    "linear_state_heads": 0,
+    "two_layer_receptive_field": 255
+   },
+   "state": {
+    "bytes_per_layer": 262144,
+    "bytes_all_layers": 524288,
+    "T": 256
+   }
+  },
+  "window": {
+   "access": {
+    "T": 256,
+    "mean_positions_per_query_per_head": [
+     56.125,
+     56.125,
+     56.125,
+     56.125
+    ],
+    "max_positions_per_query_per_head": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ],
+    "attended_pairs_total": 114944.0,
+    "linear_state_heads": 0,
+    "two_layer_receptive_field": 126
+   },
+   "state": {
+    "bytes_per_layer": 65536,
+    "bytes_all_layers": 131072,
+    "T": 256
+   }
+  },
+  "linear": {
+   "access": {
+    "T": 256,
+    "mean_positions_per_query_per_head": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "max_positions_per_query_per_head": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "attended_pairs_total": 0,
+    "linear_state_heads": 4,
+    "two_layer_receptive_field": 255
+   },
+   "state": {
+    "bytes_per_layer": 16896,
+    "bytes_all_layers": 33792,
+    "T": 256
+   }
+  },
+  "dilated": {
+   "access": {
+    "T": 256,
+    "mean_positions_per_query_per_head": [
+     56.125,
+     56.125,
+     32.5,
+     32.5
+    ],
+    "max_positions_per_query_per_head": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ],
+    "attended_pairs_total": 90752.0,
+    "linear_state_heads": 0,
+    "two_layer_receptive_field": 255
+   },
+   "state": {
+    "bytes_per_layer": 162304,
+    "bytes_all_layers": 324608,
+    "T": 256
+   }
+  },
+  "local_linear": {
+   "access": {
+    "T": 256,
+    "mean_positions_per_query_per_head": [
+     30.9375,
+     30.9375,
+     null,
+     null
+    ],
+    "max_positions_per_query_per_head": [
+     33.0,
+     33.0,
+     null,
+     null
+    ],
+    "attended_pairs_total": 31680.0,
+    "linear_state_heads": 2,
+    "two_layer_receptive_field": 255
+   },
+   "state": {
+    "bytes_per_layer": 16896,
+    "bytes_all_layers": 33792,
+    "T": 256
+   }
+  }
+ }
+}

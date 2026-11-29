@@ -1,0 +1,726 @@
+{
+ "n_records": 3592,
+ "seconds": 521.225502512,
+ "per_prompt": [
+  {
+   "prompt_id": "GSM8K-0000",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.8192771084337349
+  },
+  {
+   "prompt_id": "GSM8K-0001",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.925
+  },
+  {
+   "prompt_id": "GSM8K-0002",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.9182389937106918
+  },
+  {
+   "prompt_id": "GSM8K-0003",
+   "len": 101,
+   "eos": true,
+   "acc_over_examined": 0.7311827956989247
+  },
+  {
+   "prompt_id": "GSM8K-0004",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.9130434782608695
+  },
+  {
+   "prompt_id": "GSM8K-0005",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.9806451612903225
+  },
+  {
+   "prompt_id": "GSM8K-0006",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.9367088607594937
+  },
+  {
+   "prompt_id": "GSM8K-0007",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.8827160493827161
+  },
+  {
+   "prompt_id": "GSM8K-0008",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.7440476190476191
+  },
+  {
+   "prompt_id": "GSM8K-0009",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.8765432098765432
+  },
+  {
+   "prompt_id": "GSM8K-0010",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.89375
+  },
+  {
+   "prompt_id": "GSM8K-0011",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.9615384615384616
+  },
+  {
+   "prompt_id": "GSM8K-0012",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.967948717948718
+  },
+  {
+   "prompt_id": "GSM8K-0013",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.9490445859872612
+  },
+  {
+   "prompt_id": "GSM8K-0014",
+   "len": 84,
+   "eos": true,
+   "acc_over_examined": 0.8611111111111112
+  },
+  {
+   "prompt_id": "GSM8K-0015",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.9
+  },
+  {
+   "prompt_id": "GSM8K-0016",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.9006211180124224
+  },
+  {
+   "prompt_id": "GSM8K-0017",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.8658536585365854
+  },
+  {
+   "prompt_id": "GSM8K-0018",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.9551282051282052
+  },
+  {
+   "prompt_id": "GSM8K-0019",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.9240506329113924
+  },
+  {
+   "prompt_id": "GSM8K-0020",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.91875
+  },
+  {
+   "prompt_id": "GSM8K-0021",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.9554140127388535
+  },
+  {
+   "prompt_id": "GSM8K-0022",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.8466257668711656
+  },
+  {
+   "prompt_id": "GSM8K-0023",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.9741935483870968
+  },
+  {
+   "prompt_id": "GSM8K-0024",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.9056603773584906
+  },
+  {
+   "prompt_id": "GSM8K-0025",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.8424242424242424
+  },
+  {
+   "prompt_id": "GSM8K-0026",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.9125
+  },
+  {
+   "prompt_id": "GSM8K-0027",
+   "len": 89,
+   "eos": true,
+   "acc_over_examined": 0.9452054794520548
+  },
+  {
+   "prompt_id": "GSM8K-0028",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.901840490797546
+  },
+  {
+   "prompt_id": "GSM8K-0029",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.852760736196319
+  },
+  {
+   "prompt_id": "GSM8K-0030",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.9125
+  },
+  {
+   "prompt_id": "GSM8K-0031",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.9363057324840764
+  },
+  {
+   "prompt_id": "GSM8K-0032",
+   "len": 116,
+   "eos": true,
+   "acc_over_examined": 0.8979591836734694
+  },
+  {
+   "prompt_id": "GSM8K-0033",
+   "len": 138,
+   "eos": true,
+   "acc_over_examined": 0.8974358974358975
+  },
+  {
+   "prompt_id": "GSM8K-0034",
+   "len": 115,
+   "eos": true,
+   "acc_over_examined": 0.9270833333333334
+  },
+  {
+   "prompt_id": "GSM8K-0035",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.8203592814371258
+  },
+  {
+   "prompt_id": "GSM8K-0036",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.9741935483870968
+  },
+  {
+   "prompt_id": "GSM8K-0037",
+   "len": 179,
+   "eos": true,
+   "acc_over_examined": 0.78125
+  },
+  {
+   "prompt_id": "GSM8K-0038",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.8597560975609756
+  },
+  {
+   "prompt_id": "GSM8K-0039",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.9367088607594937
+  },
+  {
+   "prompt_id": "GSM8K-0040",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.7588235294117647
+  },
+  {
+   "prompt_id": "GSM8K-0041",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.8703703703703703
+  },
+  {
+   "prompt_id": "GSM8K-0042",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.9130434782608695
+  },
+  {
+   "prompt_id": "GSM8K-0043",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.8588957055214724
+  },
+  {
+   "prompt_id": "GSM8K-0044",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.967741935483871
+  },
+  {
+   "prompt_id": "GSM8K-0045",
+   "len": 178,
+   "eos": true,
+   "acc_over_examined": 0.8300653594771242
+  },
+  {
+   "prompt_id": "GSM8K-0046",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.90625
+  },
+  {
+   "prompt_id": "GSM8K-0047",
+   "len": 148,
+   "eos": true,
+   "acc_over_examined": 0.975
+  },
+  {
+   "prompt_id": "GSM8K-0048",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.967741935483871
+  },
+  {
+   "prompt_id": "GSM8K-0049",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.925
+  },
+  {
+   "prompt_id": "GSM8K-0050",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.9741935483870968
+  },
+  {
+   "prompt_id": "GSM8K-0051",
+   "len": 186,
+   "eos": true,
+   "acc_over_examined": 0.8598726114649682
+  },
+  {
+   "prompt_id": "GSM8K-0052",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.9805194805194806
+  },
+  {
+   "prompt_id": "GSM8K-0053",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.9125
+  },
+  {
+   "prompt_id": "GSM8K-0054",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.9177215189873418
+  },
+  {
+   "prompt_id": "GSM8K-0055",
+   "len": 100,
+   "eos": true,
+   "acc_over_examined": 0.9390243902439024
+  },
+  {
+   "prompt_id": "GSM8K-0056",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.9177215189873418
+  },
+  {
+   "prompt_id": "GSM8K-0057",
+   "len": 79,
+   "eos": true,
+   "acc_over_examined": 0.8529411764705882
+  },
+  {
+   "prompt_id": "GSM8K-0058",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.9192546583850931
+  },
+  {
+   "prompt_id": "GSM8K-0059",
+   "len": 192,
+   "eos": false,
+   "acc_over_examined": 0.9308176100628931
+  },
+  {
+   "prompt_id": "SHORT-familiar-0000",
+   "len": 2,
+   "eos": true,
+   "acc_over_examined": 1.0
+  },
+  {
+   "prompt_id": "SHORT-familiar-0001",
+   "len": 15,
+   "eos": true,
+   "acc_over_examined": 0.7692307692307693
+  },
+  {
+   "prompt_id": "SHORT-familiar-0002",
+   "len": 26,
+   "eos": true,
+   "acc_over_examined": 0.6666666666666666
+  },
+  {
+   "prompt_id": "SHORT-familiar-0003",
+   "len": 2,
+   "eos": true,
+   "acc_over_examined": 1.0
+  },
+  {
+   "prompt_id": "SHORT-familiar-0004",
+   "len": 18,
+   "eos": true,
+   "acc_over_examined": 0.6875
+  },
+  {
+   "prompt_id": "SHORT-familiar-0005",
+   "len": 40,
+   "eos": true,
+   "acc_over_examined": 0.8571428571428571
+  },
+  {
+   "prompt_id": "SHORT-familiar-0006",
+   "len": 2,
+   "eos": true,
+   "acc_over_examined": 1.0
+  },
+  {
+   "prompt_id": "SHORT-familiar-0007",
+   "len": 13,
+   "eos": true,
+   "acc_over_examined": 0.9090909090909091
+  },
+  {
+   "prompt_id": "SHORT-familiar-0008",
+   "len": 67,
+   "eos": true,
+   "acc_over_examined": 0.7333333333333333
+  },
+  {
+   "prompt_id": "SHORT-familiar-0009",
+   "len": 2,
+   "eos": true,
+   "acc_over_examined": 1.0
+  },
+  {
+   "prompt_id": "SHORT-familiar-0010",
+   "len": 47,
+   "eos": true,
+   "acc_over_examined": 0.7380952380952381
+  },
+  {
+   "prompt_id": "SHORT-familiar-0011",
+   "len": 9,
+   "eos": true,
+   "acc_over_examined": 1.0
+  },
+  {
+   "prompt_id": "SHORT-familiar-0012",
+   "len": 2,
+   "eos": true,
+   "acc_over_examined": 1.0
+  },
+  {
+   "prompt_id": "SHORT-familiar-0013",
+   "len": 73,
+   "eos": true,
+   "acc_over_examined": 0.8870967741935484
+  },
+  {
+   "prompt_id": "SHORT-familiar-0014",
+   "len": 18,
+   "eos": true,
+   "acc_over_examined": 0.875
+  },
+  {
+   "prompt_id": "SHORT-familiar-0015",
+   "len": 2,
+   "eos": true,
+   "acc_over_examined": 1.0
+  },
+  {
+   "prompt_id": "SHORT-familiar-0016",
+   "len": 40,
+   "eos": true,
+   "acc_over_examined": 0.8611111111111112
+  },
+  {
+   "prompt_id": "SHORT-familiar-0017",
+   "len": 21,
+   "eos": true,
+   "acc_over_examined": 0.75
+  },
+  {
+   "prompt_id": "SHORT-familiar-0018",
+   "len": 2,
+   "eos": true,
+   "acc_over_examined": 1.0
+  },
+  {
+   "prompt_id": "SHORT-familiar-0019",
+   "len": 53,
+   "eos": true,
+   "acc_over_examined": 0.8913043478260869
+  },
+  {
+   "prompt_id": "SHORT-familiar-0020",
+   "len": 29,
+   "eos": true,
+   "acc_over_examined": 0.7692307692307693
+  },
+  {
+   "prompt_id": "SHORT-familiar-0021",
+   "len": 2,
+   "eos": true,
+   "acc_over_examined": 1.0
+  },
+  {
+   "prompt_id": "SHORT-familiar-0022",
+   "len": 168,
+   "eos": true,
+   "acc_over_examined": 0.7142857142857143
+  },
+  {
+   "prompt_id": "SHORT-familiar-0023",
+   "len": 8,
+   "eos": true,
+   "acc_over_examined": 1.0
+  },
+  {
+   "prompt_id": "SHORT-familiar-0024",
+   "len": 2,
+   "eos": true,
+   "acc_over_examined": 1.0
+  },
+  {
+   "prompt_id": "SHORT-familiar-0025",
+   "len": 29,
+   "eos": true,
+   "acc_over_examined": 0.875
+  },
+  {
+   "prompt_id": "SHORT-familiar-0026",
+   "len": 14,
+   "eos": true,
+   "acc_over_examined": 0.7692307692307693
+  },
+  {
+   "prompt_id": "SHORT-familiar-0027",
+   "len": 2,
+   "eos": true,
+   "acc_over_examined": 1.0
+  },
+  {
+   "prompt_id": "SHORT-familiar-0028",
+   "len": 13,
+   "eos": true,
+   "acc_over_examined": 0.75
+  },
+  {
+   "prompt_id": "SHORT-familiar-0029",
+   "len": 130,
+   "eos": true,
+   "acc_over_examined": 0.6833333333333333
+  },
+  {
+   "prompt_id": "SHORT-shifted-0000",
+   "len": 2,
+   "eos": true,
+   "acc_over_examined": 1.0
+  },
+  {
+   "prompt_id": "SHORT-shifted-0001",
+   "len": 5,
+   "eos": true,
+   "acc_over_examined": 1.0
+  },
+  {
+   "prompt_id": "SHORT-shifted-0002",
+   "len": 76,
+   "eos": true,
+   "acc_over_examined": 0.7794117647058824
+  },
+  {
+   "prompt_id": "SHORT-shifted-0003",
+   "len": 2,
+   "eos": true,
+   "acc_over_examined": 1.0
+  },
+  {
+   "prompt_id": "SHORT-shifted-0004",
+   "len": 5,
+   "eos": true,
+   "acc_over_examined": 1.0
+  },
+  {
+   "prompt_id": "SHORT-shifted-0005",
+   "len": 12,
+   "eos": true,
+   "acc_over_examined": 0.8181818181818182
+  },
+  {
+   "prompt_id": "SHORT-shifted-0006",
+   "len": 2,
+   "eos": true,
+   "acc_over_examined": 1.0
+  },
+  {
+   "prompt_id": "SHORT-shifted-0007",
+   "len": 4,
+   "eos": true,
+   "acc_over_examined": 1.0
+  },
+  {
+   "prompt_id": "SHORT-shifted-0008",
+   "len": 13,
+   "eos": true,
+   "acc_over_examined": 0.7272727272727273
+  },
+  {
+   "prompt_id": "SHORT-shifted-0009",
+   "len": 2,
+   "eos": true,
+   "acc_over_examined": 0.5
+  },
+  {
+   "prompt_id": "SHORT-shifted-0010",
+   "len": 5,
+   "eos": true,
+   "acc_over_examined": 1.0
+  },
+  {
+   "prompt_id": "SHORT-shifted-0011",
+   "len": 95,
+   "eos": true,
+   "acc_over_examined": 0.6741573033707865
+  },
+  {
+   "prompt_id": "SHORT-shifted-0012",
+   "len": 2,
+   "eos": true,
+   "acc_over_examined": 1.0
+  },
+  {
+   "prompt_id": "SHORT-shifted-0013",
+   "len": 5,
+   "eos": true,
+   "acc_over_examined": 1.0
+  },
+  {
+   "prompt_id": "SHORT-shifted-0014",
+   "len": 16,
+   "eos": true,
+   "acc_over_examined": 0.7142857142857143
+  },
+  {
+   "prompt_id": "SHORT-shifted-0015",
+   "len": 2,
+   "eos": true,
+   "acc_over_examined": 1.0
+  },
+  {
+   "prompt_id": "SHORT-shifted-0016",
+   "len": 5,
+   "eos": true,
+   "acc_over_examined": 1.0
+  },
+  {
+   "prompt_id": "SHORT-shifted-0017",
+   "len": 11,
+   "eos": true,
+   "acc_over_examined": 0.7272727272727273
+  },
+  {
+   "prompt_id": "SHORT-shifted-0018",
+   "len": 2,
+   "eos": true,
+   "acc_over_examined": 1.0
+  },
+  {
+   "prompt_id": "SHORT-shifted-0019",
+   "len": 5,
+   "eos": true,
+   "acc_over_examined": 1.0
+  },
+  {
+   "prompt_id": "SHORT-shifted-0020",
+   "len": 120,
+   "eos": true,
+   "acc_over_examined": 0.8640776699029126
+  },
+  {
+   "prompt_id": "SHORT-shifted-0021",
+   "len": 2,
+   "eos": true,
+   "acc_over_examined": 1.0
+  },
+  {
+   "prompt_id": "SHORT-shifted-0022",
+   "len": 5,
+   "eos": true,
+   "acc_over_examined": 1.0
+  },
+  {
+   "prompt_id": "SHORT-shifted-0023",
+   "len": 18,
+   "eos": true,
+   "acc_over_examined": 0.7647058823529411
+  },
+  {
+   "prompt_id": "SHORT-shifted-0024",
+   "len": 2,
+   "eos": true,
+   "acc_over_examined": 0.5
+  },
+  {
+   "prompt_id": "SHORT-shifted-0025",
+   "len": 4,
+   "eos": true,
+   "acc_over_examined": 1.0
+  },
+  {
+   "prompt_id": "SHORT-shifted-0026",
+   "len": 23,
+   "eos": true,
+   "acc_over_examined": 0.7142857142857143
+  },
+  {
+   "prompt_id": "SHORT-shifted-0027",
+   "len": 2,
+   "eos": true,
+   "acc_over_examined": 1.0
+  },
+  {
+   "prompt_id": "SHORT-shifted-0028",
+   "len": 5,
+   "eos": true,
+   "acc_over_examined": 1.0
+  },
+  {
+   "prompt_id": "SHORT-shifted-0029",
+   "len": 28,
+   "eos": true,
+   "acc_over_examined": 0.76
+  }
+ ]
+}

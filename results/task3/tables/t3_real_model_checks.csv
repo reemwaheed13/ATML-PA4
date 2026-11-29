@@ -1,0 +1,10 @@
+prompt_id,model,cache_len_one,cache_len_chunked,max_key_diff,max_logit_diff_chunked_vs_one,max_logit_diff_cached_vs_full,argmax_equal,rounds,max_verify_logit_err_vs_full_forward,n_tokens
+GSM8K-0000,target,94,94,0.09375,0.0322265625,0.03125,True,,,
+GSM8K-0000,draft,94,94,0.125,0.046875,0.02734375,True,,,
+GSM8K-0000,speculative_debug,,,,,,,14,0.109375,48
+SHORT-familiar-0000,target,50,50,0.125,0.063720703125,0.0390625,True,,,
+SHORT-familiar-0000,draft,50,50,0.125,0.03515625,0.03125,True,,,
+SHORT-familiar-0000,speculative_debug,,,,,,,1,0.0316162109375,2
+SHORT-shifted-0000,target,57,57,0.125,0.0390625,0.03173828125,True,,,
+SHORT-shifted-0000,draft,57,57,0.125,0.033203125,0.03125,True,,,
+SHORT-shifted-0000,speculative_debug,,,,,,,1,0.0625,2

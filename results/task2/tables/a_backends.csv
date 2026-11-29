@@ -1,0 +1,13 @@
+dtype,L,dense,sdpa,sdpa_cudnn,sdpa_efficient,sdpa_flash,sdpa_math,tiled
+fp16,256,ok,ok fwd=flash bwd=flash,ok,ok,ok,ok,ok
+fp16,512,ok,ok fwd=flash bwd=flash,ok,ok,ok,ok,ok
+fp16,1024,ok,ok fwd=flash bwd=flash,ok,ok,ok,ok,ok
+fp16,2048,ok,ok fwd=flash bwd=flash,ok,ok,ok,ok,ok
+fp16,4096,ok,ok fwd=flash bwd=flash,ok,ok,ok,ok,ok
+fp16,8192,ok,ok fwd=efficient bwd=efficient,unsupported,ok,unsupported,ok,ok
+fp32,256,ok,ok fwd=efficient bwd=efficient,unsupported,ok,unsupported,ok,ok
+fp32,512,ok,ok fwd=efficient bwd=efficient,unsupported,ok,unsupported,ok,ok
+fp32,1024,ok,ok fwd=efficient bwd=efficient,unsupported,ok,unsupported,ok,ok
+fp32,2048,ok,ok fwd=efficient bwd=efficient,unsupported,ok,unsupported,ok,ok
+fp32,4096,ok,ok fwd=efficient bwd=efficient,unsupported,ok,unsupported,ok,ok
+fp32,8192,ok,ok fwd=efficient bwd=efficient,unsupported,ok,unsupported,ok,ok

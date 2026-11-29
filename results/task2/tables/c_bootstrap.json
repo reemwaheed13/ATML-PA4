@@ -1,0 +1,182 @@
+[
+ {
+  "a": "fp16",
+  "b": "sink_recent",
+  "metric": "exact_match (b - a, pp/100)",
+  "observed_diff": -0.6666666666666667,
+  "ci_lo": -0.7333333333333334,
+  "ci_hi": -0.5944444444444444,
+  "n_resamples": 2000
+ },
+ {
+  "a": "fp16",
+  "b": "sink_recent",
+  "metric": "ref_answer_nll_mean (b - a)",
+  "observed": 1.8320950815037578,
+  "ci_lo": 1.6376309359360168,
+  "ci_hi": 2.024965004491006,
+  "n_resamples": 2000,
+  "n_units": 180,
+  "statistic": "diff"
+ },
+ {
+  "a": "fp16",
+  "b": "question_aware",
+  "metric": "exact_match (b - a, pp/100)",
+  "observed_diff": 0.0,
+  "ci_lo": 0.0,
+  "ci_hi": 0.0,
+  "n_resamples": 2000
+ },
+ {
+  "a": "fp16",
+  "b": "question_aware",
+  "metric": "ref_answer_nll_mean (b - a)",
+  "observed": -0.0001660784165728222,
+  "ci_lo": -0.0003141387576559079,
+  "ci_hi": -3.250588630786895e-05,
+  "n_resamples": 2000,
+  "n_units": 180,
+  "statistic": "diff"
+ },
+ {
+  "a": "fp16",
+  "b": "int4_tokenwise",
+  "metric": "exact_match (b - a, pp/100)",
+  "observed_diff": -1.0,
+  "ci_lo": -1.0,
+  "ci_hi": -1.0,
+  "n_resamples": 2000
+ },
+ {
+  "a": "fp16",
+  "b": "int4_tokenwise",
+  "metric": "ref_answer_nll_mean (b - a)",
+  "observed": 4.359261199040157,
+  "ci_lo": 4.23472549613986,
+  "ci_hi": 4.490539913257231,
+  "n_resamples": 2000,
+  "n_units": 180,
+  "statistic": "diff"
+ },
+ {
+  "a": "fp16",
+  "b": "int4_channelwise",
+  "metric": "exact_match (b - a, pp/100)",
+  "observed_diff": 0.0,
+  "ci_lo": 0.0,
+  "ci_hi": 0.0,
+  "n_resamples": 2000
+ },
+ {
+  "a": "fp16",
+  "b": "int4_channelwise",
+  "metric": "ref_answer_nll_mean (b - a)",
+  "observed": 0.0006552551585425844,
+  "ci_lo": 0.0004203376471195951,
+  "ci_hi": 0.000908975843776716,
+  "n_resamples": 2000,
+  "n_units": 180,
+  "statistic": "diff"
+ },
+ {
+  "a": "fp16",
+  "b": "hybrid",
+  "metric": "exact_match (b - a, pp/100)",
+  "observed_diff": -0.01666666666666672,
+  "ci_lo": -0.03888888888888886,
+  "ci_hi": 0.0,
+  "n_resamples": 2000
+ },
+ {
+  "a": "fp16",
+  "b": "hybrid",
+  "metric": "ref_answer_nll_mean (b - a)",
+  "observed": 0.015764571227919078,
+  "ci_lo": 0.0016461581445683907,
+  "ci_hi": 0.036095660210493305,
+  "n_resamples": 2000,
+  "n_units": 180,
+  "statistic": "diff"
+ },
+ {
+  "a": "sink_recent",
+  "b": "question_aware",
+  "metric": "exact_match (b - a, pp/100)",
+  "observed_diff": 0.6666666666666667,
+  "ci_lo": 0.5944444444444444,
+  "ci_hi": 0.7333333333333334,
+  "n_resamples": 2000
+ },
+ {
+  "a": "sink_recent",
+  "b": "question_aware",
+  "metric": "ref_answer_nll_mean (b - a)",
+  "observed": -1.8322611599203305,
+  "ci_lo": -2.02434440832982,
+  "ci_hi": -1.6377508374064949,
+  "n_resamples": 2000,
+  "n_units": 180,
+  "statistic": "diff"
+ },
+ {
+  "a": "int4_tokenwise",
+  "b": "int4_channelwise",
+  "metric": "exact_match (b - a, pp/100)",
+  "observed_diff": 1.0,
+  "ci_lo": 1.0,
+  "ci_hi": 1.0,
+  "n_resamples": 2000
+ },
+ {
+  "a": "int4_tokenwise",
+  "b": "int4_channelwise",
+  "metric": "ref_answer_nll_mean (b - a)",
+  "observed": -4.358605943881614,
+  "ci_lo": -4.488584408103756,
+  "ci_hi": -4.233696727492982,
+  "n_resamples": 2000,
+  "n_units": 180,
+  "statistic": "diff"
+ },
+ {
+  "a": "question_aware",
+  "b": "hybrid",
+  "metric": "exact_match (b - a, pp/100)",
+  "observed_diff": -0.01666666666666672,
+  "ci_lo": -0.03888888888888886,
+  "ci_hi": 0.0,
+  "n_resamples": 2000
+ },
+ {
+  "a": "question_aware",
+  "b": "hybrid",
+  "metric": "ref_answer_nll_mean (b - a)",
+  "observed": 0.0159306496444919,
+  "ci_lo": 0.0017330799955339493,
+  "ci_hi": 0.03634151378860729,
+  "n_resamples": 2000,
+  "n_units": 180,
+  "statistic": "diff"
+ },
+ {
+  "a": "int4_channelwise",
+  "b": "hybrid",
+  "metric": "exact_match (b - a, pp/100)",
+  "observed_diff": -0.01666666666666672,
+  "ci_lo": -0.03888888888888886,
+  "ci_hi": 0.0,
+  "n_resamples": 2000
+ },
+ {
+  "a": "int4_channelwise",
+  "b": "hybrid",
+  "metric": "ref_answer_nll_mean (b - a)",
+  "observed": 0.015109316069376492,
+  "ci_lo": 0.001057254382612882,
+  "ci_hi": 0.035291683633133494,
+  "n_resamples": 2000,
+  "n_units": 180,
+  "statistic": "diff"
+ }
+]

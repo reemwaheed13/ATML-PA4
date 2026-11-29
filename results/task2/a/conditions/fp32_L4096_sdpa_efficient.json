@@ -1,0 +1,90 @@
+{
+ "method": "sdpa_efficient",
+ "dtype": "fp32",
+ "L": 4096,
+ "B": 2,
+ "H": 4,
+ "d": 64,
+ "tile_size": null,
+ "limitation": null,
+ "reference": "dense FP32 on the same FP32 tensors",
+ "output_error": {
+  "max_abs": 1.430511474609375e-06,
+  "mean_abs": 3.820428418066513e-08,
+  "rel_fro": 8.136896667565452e-07,
+  "finite": true
+ },
+ "output_finite": true,
+ "forward": {
+  "times_ms": [
+   2.509007999833557,
+   2.4111640000228363,
+   2.4659619998601556,
+   2.5075290000131645,
+   2.374679000240576,
+   2.466453000124602,
+   2.4599139997008024,
+   2.4250659998870105,
+   2.547416999732377,
+   2.456488999996509
+  ],
+  "mean_ms": 2.462368099941159,
+  "std_ms": 0.05079476808848047,
+  "median_ms": 2.4659619998601556,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_mem": {
+  "peak_alloc_mb": 88.2509765625,
+  "peak_alloc_above_baseline_mb": 8.0009765625,
+  "peak_reserved_mb": 574.0,
+  "baseline_alloc_mb": 80.25
+ },
+ "grad_error": {
+  "dQ": {
+   "max_abs": 2.7418136596679688e-06,
+   "mean_abs": 4.675004561249807e-08,
+   "rel_fro": 1.1666035106827621e-06,
+   "finite": true
+  },
+  "dK": {
+   "max_abs": 9.5367431640625e-06,
+   "mean_abs": 4.6059419389621326e-08,
+   "rel_fro": 1.8441529618939967e-06,
+   "finite": true
+  },
+  "dV": {
+   "max_abs": 1.1682510375976562e-05,
+   "mean_abs": 4.19981063259911e-08,
+   "rel_fro": 1.6920004100029473e-06,
+   "finite": true
+  }
+ },
+ "forward_backward": {
+  "times_ms": [
+   10.091317999922467,
+   10.037895000095887,
+   10.108400000262918,
+   10.065585000120336,
+   10.081942999931925,
+   10.043817000223498,
+   10.206316000221705,
+   10.149544999876525,
+   10.236597000130132,
+   10.226315000181785
+  ],
+  "mean_ms": 10.124773100096718,
+  "std_ms": 0.07520704667211658,
+  "median_ms": 10.108400000262918,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_backward_mem": {
+  "peak_alloc_mb": 152.6259765625,
+  "peak_alloc_above_baseline_mb": 24.3759765625,
+  "peak_reserved_mb": 574.0,
+  "baseline_alloc_mb": 128.25
+ },
+ "status": "ok",
+ "reference_available": true
+}

@@ -1,0 +1,46 @@
+{
+ "method": "dilated",
+ "attn_type": "dilated",
+ "linear_mode": "parallel",
+ "T": 4096,
+ "B": 4,
+ "H": 4,
+ "d": 32,
+ "layers": 2,
+ "materializes": "dense (H,T,T) boolean mask + dense scores inside SDPA",
+ "n_warmup": 3,
+ "n_rep": 10,
+ "dtype": "float32",
+ "status": "ok",
+ "times_ms": [
+  33.31808999973873,
+  33.017040000231646,
+  32.519342999876244,
+  33.145844000046054,
+  32.83108200002971,
+  32.50266900022325,
+  33.19992300021113,
+  32.72759099991163,
+  32.71053399976154,
+  33.34050000012212
+ ],
+ "mean_ms": 32.931261600015205,
+ "std_ms": 0.31557736436694245,
+ "median_ms": 32.92406100013068,
+ "tokens_per_s": 497521.17604848865,
+ "peak_alloc_mb": 385.91259765625,
+ "peak_alloc_above_inputs_mb": 368.0009765625,
+ "peak_reserved_mb": 622.0,
+ "theory": {
+  "pairs_per_layer_all_heads": 1028416.0,
+  "state_bytes_per_layer": 162304,
+  "mask_bytes": 67108864,
+  "linear_kernel_matrix_bytes": 0
+ },
+ "env": {
+  "torch": "2.14.1+cu130",
+  "python": "3.13.16",
+  "device": "cuda",
+  "cuda_device": "NVIDIA L4"
+ }
+}

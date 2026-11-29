@@ -1,0 +1,90 @@
+{
+ "method": "sdpa_efficient",
+ "dtype": "fp32",
+ "L": 512,
+ "B": 2,
+ "H": 4,
+ "d": 64,
+ "tile_size": null,
+ "limitation": null,
+ "reference": "dense FP32 on the same FP32 tensors",
+ "output_error": {
+  "max_abs": 2.562999725341797e-06,
+  "mean_abs": 7.222540432394453e-08,
+  "rel_fro": 6.359081794471422e-07,
+  "finite": true
+ },
+ "output_finite": true,
+ "forward": {
+  "times_ms": [
+   0.2142480002476077,
+   0.19546800012903986,
+   0.1855040000009467,
+   0.18737500022325548,
+   1.266932999897108,
+   0.21089399979246082,
+   0.19736200010811444,
+   0.18662699994820287,
+   0.18286300019099144,
+   0.19133499972667778
+  ],
+  "mean_ms": 0.3018609000264405,
+  "std_ms": 0.33925668752831817,
+  "median_ms": 0.19546800012903986,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_mem": {
+  "peak_alloc_mb": 25.2509765625,
+  "peak_alloc_above_baseline_mb": 1.0009765625,
+  "peak_reserved_mb": 50.0,
+  "baseline_alloc_mb": 24.25
+ },
+ "grad_error": {
+  "dQ": {
+   "max_abs": 2.6226043701171875e-06,
+   "mean_abs": 9.160570613175878e-08,
+   "rel_fro": 9.777011200640118e-07,
+   "finite": true
+  },
+  "dK": {
+   "max_abs": 5.0067901611328125e-06,
+   "mean_abs": 7.895910414390528e-08,
+   "rel_fro": 1.1226993592572398e-06,
+   "finite": true
+  },
+  "dV": {
+   "max_abs": 5.0067901611328125e-06,
+   "mean_abs": 6.745975156263739e-08,
+   "rel_fro": 8.696876534486364e-07,
+   "finite": true
+  }
+ },
+ "forward_backward": {
+  "times_ms": [
+   0.6688299999950686,
+   0.6889000001137902,
+   0.7084210001266911,
+   0.6861520000711607,
+   0.6723790002070018,
+   0.6930070003363653,
+   0.6749029998900369,
+   0.6707689999529975,
+   0.7038689996079484,
+   0.6799489997320052
+  ],
+  "mean_ms": 0.6847179000033066,
+  "std_ms": 0.013885154589208451,
+  "median_ms": 0.6861520000711607,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_backward_mem": {
+  "peak_alloc_mb": 34.2822265625,
+  "peak_alloc_above_baseline_mb": 4.0322265625,
+  "peak_reserved_mb": 58.0,
+  "baseline_alloc_mb": 30.25
+ },
+ "status": "ok",
+ "reference_available": true
+}

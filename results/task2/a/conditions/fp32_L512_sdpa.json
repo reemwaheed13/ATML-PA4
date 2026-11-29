@@ -1,0 +1,103 @@
+{
+ "method": "sdpa",
+ "dtype": "fp32",
+ "L": 512,
+ "B": 2,
+ "H": 4,
+ "d": 64,
+ "tile_size": null,
+ "limitation": null,
+ "reference": "dense FP32 on the same FP32 tensors",
+ "output_error": {
+  "max_abs": 2.562999725341797e-06,
+  "mean_abs": 7.222540432394453e-08,
+  "rel_fro": 6.359081794471422e-07,
+  "finite": true
+ },
+ "output_finite": true,
+ "forward": {
+  "times_ms": [
+   0.17178500002046349,
+   0.16553000023122877,
+   0.15914200002953294,
+   0.1625549998607312,
+   0.1641559997551667,
+   0.17676999959803652,
+   0.16046100017774734,
+   0.15454399999725865,
+   0.15558899985990138,
+   0.15505200008192332
+  ],
+  "mean_ms": 0.16255839996119903,
+  "std_ms": 0.007331079318481956,
+  "median_ms": 0.1625549998607312,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_mem": {
+  "peak_alloc_mb": 25.2509765625,
+  "peak_alloc_above_baseline_mb": 1.0009765625,
+  "peak_reserved_mb": 50.0,
+  "baseline_alloc_mb": 24.25
+ },
+ "grad_error": {
+  "dQ": {
+   "max_abs": 2.6226043701171875e-06,
+   "mean_abs": 9.159741409803246e-08,
+   "rel_fro": 9.77629156295734e-07,
+   "finite": true
+  },
+  "dK": {
+   "max_abs": 5.0067901611328125e-06,
+   "mean_abs": 7.895910414390528e-08,
+   "rel_fro": 1.1226993592572398e-06,
+   "finite": true
+  },
+  "dV": {
+   "max_abs": 5.0067901611328125e-06,
+   "mean_abs": 6.745975156263739e-08,
+   "rel_fro": 8.696876534486364e-07,
+   "finite": true
+  }
+ },
+ "forward_backward": {
+  "times_ms": [
+   0.6558850000146776,
+   0.6419619999178394,
+   0.6305000001702865,
+   0.6434960000660794,
+   0.6467890002568311,
+   0.6261579997044464,
+   0.7919629997559241,
+   0.8793110000624438,
+   0.7990270000846067,
+   0.6471820001934248
+  ],
+  "mean_ms": 0.696227300022656,
+  "std_ms": 0.0910951452719481,
+  "median_ms": 0.6471820001934248,
+  "n_warmup": 3,
+  "n_rep": 10
+ },
+ "forward_backward_mem": {
+  "peak_alloc_mb": 34.2822265625,
+  "peak_alloc_above_baseline_mb": 4.0322265625,
+  "peak_reserved_mb": 58.0,
+  "baseline_alloc_mb": 30.25
+ },
+ "dispatched_forward": {
+  "backend": "efficient",
+  "kernels": [
+   "fmha_cutlassF_f32_aligned_64x64_rf_sm80(PyTorchMemEffAttention::AttentionKernel<float, cutlass::arch::Sm80, true, 64, 64, 64, true, true>::Params)"
+  ]
+ },
+ "dispatched_backward": {
+  "backend": "efficient",
+  "kernels": [
+   "fmha_cutlassB_f32_aligned_64x64_k64_sm80(PyTorchMemEffAttention::AttentionBackwardKernel<cutlass::arch::Sm80, float, true, false, false, 64, 64, 64, false>::Params)",
+   "fmha_cutlassF_f32_aligned_64x64_rf_sm80(PyTorchMemEffAttention::AttentionKernel<float, cutlass::arch::Sm80, true, 64, 64, 64, true, true>::Params)"
+  ]
+ },
+ "status": "ok",
+ "reference_available": true
+}
